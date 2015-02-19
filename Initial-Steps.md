@@ -11,6 +11,8 @@ First, you need to [download and install the JDK](http://www.oracle.com/technetw
 	* Windows: ``gradlew clean build``
 	* Linux/BSD/Mac OSX: ``./gradlew clean build``
 
+![Compilation in Progress](http://i.imgur.com/BiWzpS2.png)
+
 If all goes well, you will find several .jars that will have been just made.
 
 * In `launcher/build/libs/` will be the launcher itself. Try double clicking the file ending in "-all.jar" and the launcher should open.
