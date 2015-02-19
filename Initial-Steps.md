@@ -36,6 +36,8 @@ Try visiting the following URLs, where `http://example.com` is your site instead
 
 Do the pages load (or ask you to download)? If good, continue on.
 
+**Do you have PHP on the server?** Try `http://example.com/packages.php` to see if it works.
+
 **Unable to make the sample files load on your website?** See [[Getting Help]].
 
 ## Customizing the Launcher
@@ -51,6 +53,8 @@ newsUrl=http://example.com/news.html
 packageListUrl=http://example.com/packages.json
 selfUpdateUrl=http://example.com/latest.json
 ```
+
+**Do you have PHP on the server?** If you do, use "packages.php" instead of "packages.json."
 
 **Can't find the files?** See [[Getting Help]].
 
