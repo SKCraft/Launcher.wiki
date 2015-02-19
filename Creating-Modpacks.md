@@ -163,7 +163,9 @@ Tip: For more permanent installations, you can make it all automatic by using a 
 
 ## Multiple Modpacks
 
-If you have multiple modpacks, you still upload everything to the same folder, merging "objects" and "libraries".
+If you have multiple modpacks, you still upload everything to the same folder, merging "objects" and "libraries". Just make sure that the package listing file lists all the modpacks.
+
+You can see this in the sample project: `sample-files/upload/` contains files for both light and monster modpacks and `package.json` links to both.
 
 ## Next Steps
 
