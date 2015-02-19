@@ -105,6 +105,8 @@ Put installers (NOT universal versions) into `loaders/` and the modpack into `sr
 
 ![Custom Modpack](http://i.imgur.com/V4RsX1L.png)
 
+![Loaders](http://i.imgur.com/jmaINfZ.png)
+
 ## Building the Modpack
 
 1. From the `launcher-builder/build/libs/` folder, copy `launcher-builder-X.Y.Z-SNAPSHOT-all.jar` to your modpack's folder.
