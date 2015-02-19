@@ -27,7 +27,7 @@ Take the launcher file and run it through the [pack200 tool](http://docs.oracle.
 Inside the folder `launcher-bootstrap/src/main/resources/com/skcraft/launcher/` will be:
 
 * `lang/`, which contains language files you should change
-* `bootstrap.properties`, which important settings you must change
+* `bootstrap.properties`, which contain important settings you must change
 * `bootstrapper_icon.png`, which is the bootstrapper icon
 
 The properties file is one of the most important. It looks like:
