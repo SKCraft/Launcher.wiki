@@ -1,3 +1,7 @@
+You can make certain files optional that the user may opt into installing.
+
+![Optional Features](http://i.imgur.com/bPwxIkU.png)
+
 There are two ways to make files optional:
 
 ## info.json files
