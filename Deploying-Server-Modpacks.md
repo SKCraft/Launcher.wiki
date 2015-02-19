@@ -3,6 +3,7 @@ The server modpack deployer tool copies files to the right places, but it curren
 To use the deployer tool, run:
 
 ```
-java -cp launcher-builder-X.Y.Z-SNAPSHOT-all com.skcraft.launcher.builder.ServerCopyExport \
-  --source src \
-  --dest /path/to/server/dir/```
+java -cp launcher-builder-X.Y.Z-SNAPSHOT-all com.skcraft.launcher.builder.ServerCopyExport
+  --source src
+  --dest /path/to/server/dir/
+```
