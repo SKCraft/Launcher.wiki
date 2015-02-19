@@ -16,8 +16,6 @@ The file looks like:
 }
 ```
 
-The launcher is the one from `launcher/build/libs` (the -all.jar)
-
 The version should correspond to the version in `build.gradle` (in the source code). Change "4.0.1" to whatever version is in `build.gradle` at the moment.
 
 ## Creating the .jar.pack
@@ -49,7 +47,7 @@ Recompile the entire launcher again (using `gradlew clean build`).
 
 Double click the `-all.jar` file in `launcher-bootstrap/build/libs` to make sure it works. Check your home folder (BSD/Linux/Mac OS X users) or `My Documents` (Windows users) to see the folder name that you used.
 
-If everything works, you are done! Give players a copy of the `-all.jar` file.
+If everything works, you are done! Give players a copy of the bootstrapper `-all.jar` file.
 
 Note: Use something like [launch4j](http://launch4j.sourceforge.net/) to make an .exe file for Windows users.
 
