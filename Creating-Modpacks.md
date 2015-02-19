@@ -127,11 +127,12 @@ You do not need to worry about conflicts.
 
 ## Updating the Package Listing
 
-Open up "packages.json" (the one that you uploaded -- it can be found in `sample-files/upload`) and you will find a list of modpacks.
+The package listing file links to the modpacks available.
 
-You may want to delete the other entries, but in either case, you will need to now place your modpack into this list.
+* If you are using the PHP version (`packages.php`), then you don't have to do anything. Skip this section.
+* If you are using the .json version (`packages.json`), you manually have to update it.
 
-For example, if you used "your_modpack.json" as your "manifest-dest" (see above):
+To update it, add you modpack to the list, possibly removing the others:
 
 ```json
 {
@@ -147,8 +148,6 @@ For example, if you used "your_modpack.json" as your "manifest-dest" (see above)
     ]
 }
 ```
-
-**Are you using the PHP version?** If you have PHP support, `packages.php` will automatically detect all modpacks in the same folder and generate this file for you, so you do not have to do anything.
 
 ## How to Do Updates
 
