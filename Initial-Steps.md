@@ -13,14 +13,14 @@ First, you need to [download and install the JDK](http://www.oracle.com/technetw
 
 If all goes well, you will find several .jars that will have been just made.
 
-* In `launcher/build/libs/` will be the launcher itself. Try double clicking the file ending in `-all.jar` and the launcher should open.
+* In `launcher/build/libs/` will be the launcher itself. Try double clicking the file ending in "-all.jar" and the launcher should open.
 * In `launcher-fancy/build/libs/` will be a fancier version of the launcher.
 * In `launcher-builder/build/libs/` will be a tool you will u se to generate modpacks. 
 * In `launcher-bootstrap/build/libs/` will be the program you actually give to players to download. For now, ignore this project.
 
-**Note:** You will find two .jar files: always use the one with `-all` at the end.
-
 Keep terminal or command prompt open for now.
+
+**Unable to compile the launcher?** See [[Getting Help]].
 
 ## Upload to Site
 
@@ -36,6 +36,8 @@ Try visiting the following URLs, where `http://example.com` is your site instead
 
 Do the pages load (or ask you to download)? If good, continue on.
 
+**Unable to make the sample files load on your website?** See [[Getting Help]].
+
 ## Customizing the Launcher
 
 Browse to the folder `launcher/src/main/resources/com/skcraft/launcher` and inside, you will find `launcher.properties`, several images, and some other files.
@@ -50,6 +52,8 @@ packageListUrl=http://example.com/packages.json
 selfUpdateUrl=http://example.com/latest.json
 ```
 
+**Can't find the files?** See [[Getting Help]].
+
 ## Testing the Changes
 
 Recompile the launcher (by running `gradlew clean build`).
@@ -59,6 +63,8 @@ In `launcher/build/libs/`, start the launcher by double clicking the `-all.jar` 
 If everything worked correctly, you should see "Light Modpack" and "Heavy Modpack" on the left. Double click one of the modpacks, enter your Minecraft account, and see if the game loads. 
 
 If you view the `launcher/build/libs/` folder now, you will find a bunch of launcher files (`accounts.dat`, `config.json`, etc.). This is because the launcher, alone, uses the current folder to store data. Later on, we will set up the bootstrap program to fix this (although you are free to use the launcher like this too).
+
+**Doesn't work?** See [[Getting Help]].
 
 ## Next Steps
 
