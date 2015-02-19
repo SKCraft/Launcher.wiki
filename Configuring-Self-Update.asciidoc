@@ -1,0 +1,65 @@
+The bootstrap program:
+
+1. Downloads the launcher from your website.
+2. Updates the launcher automatically.
+
+## latest.json
+
+One of the sample files is `latest.json`. In it, it contains a link to a **pack-compressed** version of the launcher for download, as well as the latest launcher version.
+
+The file looks like:
+
+```json
+{
+    "version": "4.0.1",
+    "url": "http://example.com/launcher/versions/4.0.1.jar.pack"
+}
+```
+
+The launcher is the one from `launcher/build/libs` (the -all.jar)
+
+## Creating the .jar.pack
+
+Take the launcher file and run it through the [pack200 tool](http://docs.oracle.com/javase/7/docs/technotes/tools/share/pack200.html) that comes with the JDK. Upload this to the website and also change the URL in latest.json (also on your site).
+
+The version in this file should be the one that is in `build.gradle` (in the source code). Change "4.0.1" to whatever version is in `build.gradle` at the moment.
+
+## Customizing the Bootstrapper
+
+Inside the folder `launcher-bootstrap/src/main/resources/com/skcraft/launcher/` will be:
+
+* `lang/`, which contains language files you should change
+* `bootstrap.properties`, which important settings you must change
+* `bootstrapper_icon.png`, which is the bootstrapper icon
+
+The properties file is one of the most important. It looks like:
+
+```properties
+homeFolderWindows=Example Launcher
+homeFolder=.examplelauncher
+launcherClass=com.skcraft.launcher.Launcher
+latestUrl=http://update.skcraft.com/quark/launcher/latest.json
+```
+
+You will want to change the folder names and the the URL to `latest.json`.
+
+## Recompiling
+
+Recompile the entire launcher again (using `gradlew clean build`).
+
+Double click the `-all.jar` file in `launcher-bootstrap/build/libs` to make sure it works. Check your home folder (BSD/Linux/Mac OS X users) or `My Documents` (Windows users) to see the folder name that you used.
+
+If everything works, you are done! Give players a copy of the `-all.jar` file.
+
+Note: Use something like [launch4j](http://launch4j.sourceforge.net/) to make an .exe file for Windows users.
+
+## Pushing Launcher Updates
+
+Whenever you want to push an update:
+
+1. Update the version in `build.gradle`.
+2. Recompile the launcher.
+3. Upload the pack-compressed version of your .jar.
+4. Update the version number and URL in `latest.json`.
+
+
