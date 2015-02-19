@@ -162,6 +162,10 @@ Warning: If you use something like CloudFlare, it will cache files so your new v
 
 Tip: For more permanent installations, you can make it all automatic by using a continuous integration server like Jenkins or TeamCity.
 
+## Multiple Modpacks
+
+If you have multiple modpacks, you still upload everything to the same folder, merging "objects" and "libraries".
+
 ## Next Steps
 
 At this point,
