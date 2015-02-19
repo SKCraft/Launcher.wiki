@@ -148,6 +148,18 @@ For example, if you used "your_modpack.json" as your "manifest-dest" (see above)
 
 **Are you using the PHP version?** If you have PHP support, `packages.php` will automatically detect all modpacks in the same folder and generate this file for you, so you do not have to do anything.
 
+## How to Do Updates
+
+To do updates:
+
+1. Build the modpack (as in run the program) the same way that you did above.
+2. Upload changed files.
+3. If you are not using the automatic PHP version: change the version of the modpack in `package.json`.
+
+Warning: If you use something like CloudFlare, it will cache files so your new version will not take effect. You may have to purge the cache.
+
+Tip: For more permanent installations, you can make it all automatic by using a continuous integration server like Jenkins or TeamCity.
+
 ## Next Steps
 
 At this point,
