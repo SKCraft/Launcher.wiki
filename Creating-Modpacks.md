@@ -119,9 +119,11 @@ java -jar ../launcher-builder/build/libs/launcher-builder-X.Y.Z-SNAPSHOT-all.jar
 
 There should be a `upload/` folder now with the generated files.
 
-Compare this to the `sample-files/upload` folder.
+## Uploading the Files
 
-At this point, upload the contents of `upload/` to your website to the same place that you uploaded `sample-files` (merging "objects" and "libraries").
+Upload the contents of `upload/` to your website to the same place that you uploaded `sample-files/upload/` (merging "objects" and "libraries").
+
+You do not need to worry about conflicts.
 
 ## Updating the Package Listing
 
@@ -153,7 +155,7 @@ For example, if you used "your_modpack.json" as your "manifest-dest" (see above)
 To do updates:
 
 1. Build the modpack (as in run the program) the same way that you did above.
-2. Upload changed files.
+2. Upload changed files from `upload/`. You do not need to worry about conflicts.
 3. If you are not using the automatic PHP version: change the version of the modpack in `package.json`.
 
 Warning: If you use something like CloudFlare, it will cache files so your new version will not take effect. You may have to purge the cache.
