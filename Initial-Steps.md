@@ -36,6 +36,8 @@ Try visiting the following URLs, where `http://example.com` is your site instead
 * `http://example.com/packages.json`
 * `http://example.com/latest.json`
 
+![News Page Example](http://i.imgur.com/13XsSOI.png)
+
 Do the pages load (or ask you to download)? If good, continue on.
 
 **Do you have PHP on the server?** Try `http://example.com/packages.php` to see if it works.
@@ -67,6 +69,8 @@ Recompile the launcher (by running `gradlew clean build`).
 In `launcher/build/libs/`, start the launcher by double clicking the `-all.jar` file.
 
 If everything worked correctly, you should see "Light Modpack" and "Heavy Modpack" on the left. Double click one of the modpacks, enter your Minecraft account, and see if the game loads. 
+
+![Launcher](http://i.imgur.com/hwWenPu.png)
 
 If you view the `launcher/build/libs/` folder now, you will find a bunch of launcher files (`accounts.dat`, `config.json`, etc.). This is because the launcher, alone, uses the current folder to store data. Later on, we will set up the bootstrap program to fix this (although you are free to use the launcher like this too).
 
