@@ -26,7 +26,7 @@ In the sample project, you will find a _CLIENT and _SERVER used throughout.
 
 Note: It is possible to place a _CLIENT folder into a _SERVER folder but this would be pointless and make the file disappear entirely.
 
-### Optional Files
+### Optional Features
 
 You can make some files optional. For an example of this, browse to `sample-files/lightpack/src/mods/_CLIENT`.
 
