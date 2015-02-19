@@ -105,7 +105,7 @@ Put installers (NOT universal versions) into `loaders/` and the modpack into `sr
 3. Run the following command (note: **put it on one line**, and change "X.Y.Z" to the right version):
 
 ```
-java -jar ../launcher-builder/build/libs/launcher-builder-X.Y.Z-SNAPSHOT-all.jar 
+java -jar launcher-builder-X.Y.Z-SNAPSHOT-all.jar 
 	--version "pick_a_version"
 	--input . 
 	--output upload 
