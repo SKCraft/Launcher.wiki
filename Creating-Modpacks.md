@@ -5,6 +5,8 @@ Check out the `sample-files` folder for two modpacks:
 * "lightpack"
 * "monsterpack"
 
+![Sample Files](http://i.imgur.com/sRER1rf.png)
+
 ### Explanation
 
 * `modpack.json` has basic information about the modpack:
@@ -26,9 +28,13 @@ In the sample project, you will find a _CLIENT and _SERVER used throughout.
 
 Note: It is possible to place a _CLIENT folder into a _SERVER folder but this would be pointless and make the file disappear entirely.
 
+![_CLIENT and _SERVER Example](http://i.imgur.com/NCuKaGg.png)
+
 ### Optional Features
 
 You can make some files optional. For an example of this, browse to `sample-files/lightpack/src/mods/_CLIENT`.
+
+![Optional Files Example](http://i.imgur.com/y3xBIQd.png)
 
 Find two files:
 
@@ -97,6 +103,8 @@ Create your own folder and create:
 
 Put installers (NOT universal versions) into `loaders/` and the modpack into `src/`.
 
+![Custom Modpack](http://i.imgur.com/V4RsX1L.png)
+
 ## Building the Modpack
 
 1. From the `launcher-builder/build/libs/` folder, copy `launcher-builder-X.Y.Z-SNAPSHOT-all.jar` to your modpack's folder.
@@ -109,7 +117,7 @@ java -jar launcher-builder-X.Y.Z-SNAPSHOT-all.jar
 	--version "pick_a_version"
 	--input . 
 	--output upload 
-	--manifest-dest "upload\your_modpack.json" 
+	--manifest-dest "upload/your_modpack.json" 
 ```
 
 * "version" is the version of your modpack and it doesn't have to be a number -- whenever you want to push an update, you have to change the version code to anything else that has never been used before 
@@ -117,7 +125,11 @@ java -jar launcher-builder-X.Y.Z-SNAPSHOT-all.jar
 * "output" is the folder to put the output
 * "manifest-dest" is the manifest file that is generated
 
+![Command Prompt](http://i.imgur.com/Nt7nCHV.png)
+
 There should be a `upload/` folder now with the generated files.
+
+![Generated Files](http://i.imgur.com/LLkHRSk.png)
 
 ## Uploading the Files
 
