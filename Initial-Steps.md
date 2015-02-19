@@ -1,0 +1,65 @@
+## Requirements
+
+First, you need to [download and install the JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (Java Development Kit).
+
+## Compiling the Launcher
+
+1. Download the source code either by either [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) or [cloning the repository with Git](https://github.com/SKCraft/Launcher).
+2. Open terminal or command prompt and navigate to the directory.
+	* Windows users: Hold down your SHIFT key, right click the folder that contains "build.gradle", and click "Open command window here".
+3. Type and press ENTER:
+	* Windows: ``gradlew clean build``
+	* Linux/BSD/Mac OSX: ``./gradlew clean build``
+
+If all goes well, you will find several .jars that will have been just made.
+
+* In `launcher/build/libs/` will be the launcher itself. Try double clicking the file ending in `-all.jar` and the launcher should open.
+* In `launcher-fancy/build/libs/` will be a fancier version of the launcher.
+* In `launcher-builder/build/libs/` will be a tool you will u se to generate modpacks. 
+* In `launcher-bootstrap/build/libs/` will be the program you actually give to players to download. For now, ignore this project.
+
+**Note:** You will find two .jar files: always use the one with `-all` at the end.
+
+Keep terminal or command prompt open for now.
+
+## Upload to Site
+
+Now that you've successfully compiled the launcher, before we make any modpacks, let's start with some sample files.
+
+Find the `sample-files/upload/` folder and upload its contents to your website.
+
+Try visiting the following URLs, where `http://example.com` is your site instead:
+
+* `http://example.com/news.html`
+* `http://example.com/packages.json`
+* `http://example.com/latest.json`
+
+Do the pages load (or ask you to download)? If good, continue on.
+
+## Customizing the Launcher
+
+Browse to the folder `launcher/src/main/resources/com/skcraft/launcher` and inside, you will find `launcher.properties`, several images, and some other files.
+
+You will want to replace the images at some point, but for now, open up `launcher.properties` in your favorite text editor. For Windows users, we recommend [Notepad++](http://notepad-plus-plus.org/).
+
+Change "newsUrl," "packageListUrl", and "selfUpdateUrl" to reflect the URL to the files that you uploaded earlier, as illustrated below:
+
+```
+newsUrl=http://example.com/news.html
+packageListUrl=http://example.com/packages.json
+selfUpdateUrl=http://example.com/latest.json
+```
+
+## Testing the Changes
+
+Recompile the launcher (by running `gradlew clean build`).
+
+In `launcher/build/libs/`, start the launcher by double clicking the `-all.jar` file.
+
+If everything worked correctly, you should see "Light Modpack" and "Heavy Modpack" on the left. Double click one of the modpacks, enter your Minecraft account, and see if the game loads. 
+
+If you view the `launcher/build/libs/` folder now, you will find a bunch of launcher files (`accounts.dat`, `config.json`, etc.). This is because the launcher, alone, uses the current folder to store data. Later on, we will set up the bootstrap program to fix this (although you are free to use the launcher like this too).
+
+## Next Steps
+
+So far, so good. Onto the next page: [[Creating Modpacks]]
