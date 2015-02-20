@@ -30,6 +30,8 @@ Inside the folder `launcher-bootstrap/src/main/resources/com/skcraft/launcher/` 
 * `bootstrap.properties`, which contain important settings you must change
 * `bootstrapper_icon.png`, which is the bootstrapper icon
 
+![Bootstrap Resources](http://i.imgur.com/ieVagfT.png)
+
 The properties file is one of the most important. It looks like:
 
 ```properties
