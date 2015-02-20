@@ -22,6 +22,10 @@ The version should correspond to the version in `build.gradle` (in the source co
 
 Take the launcher file and run it through the [pack200 tool](http://docs.oracle.com/javase/7/docs/technotes/tools/share/pack200.html) that comes with the JDK. Upload this to the website and also change the URL in latest.json (also on your site).
 
+```
+pack200 --no-gzip launcher-X.Y.Z-all.jar.pack launcher-X.Y.Z-all.jar
+```
+
 ## Customizing the Bootstrapper
 
 Inside the folder `launcher-bootstrap/src/main/resources/com/skcraft/launcher/` will be:
