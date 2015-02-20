@@ -48,6 +48,8 @@ Do the pages load (or ask you to download)? If good, continue on.
 
 Browse to the folder `launcher/src/main/resources/com/skcraft/launcher` and inside, you will find `launcher.properties`, several images, and some other files.
 
+![Customization Files](http://i.imgur.com/adr5y4R.png)
+
 You will want to replace the images at some point, but for now, open up `launcher.properties` in your favorite text editor. For Windows users, we recommend [Notepad++](http://notepad-plus-plus.org/).
 
 Change "newsUrl," "packageListUrl", and "selfUpdateUrl" to reflect the URL to the files that you uploaded earlier, as illustrated below:
