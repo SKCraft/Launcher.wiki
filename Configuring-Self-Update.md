@@ -12,7 +12,7 @@ The file looks like:
 ```json
 {
     "version": "4.0.1",
-    "url": "http://example.com/launcher/versions/4.0.1.jar.pack"
+    "url": "http://example.com/versions/4.0.1.jar.pack"
 }
 ```
 
@@ -42,7 +42,7 @@ The properties file is one of the most important. It looks like:
 homeFolderWindows=Example Launcher
 homeFolder=.examplelauncher
 launcherClass=com.skcraft.launcher.Launcher
-latestUrl=http://update.skcraft.com/quark/launcher/latest.json
+latestUrl=http://example.com/latest.json
 ```
 
 * "homeFolderWindows" is the folder in "My Documents" (i.e. `C:\Users\Name\Documents\Example Launcher`)
