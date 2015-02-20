@@ -1,15 +1,16 @@
 # Launcher Wiki
 
-## Tutorial
+Tutorial
 
 1. [[Initial Steps]]
 2. [[Creating Modpacks]]
     * [[Optional Features]]
 3. [[Configuring Self-Update]]
 
-## Other Pages
+Further reading:
 
 * [[Deploying Server Modpacks]]
+* [[Fancy Launcher]]
 * [[Getting Help]]
 
 ***
