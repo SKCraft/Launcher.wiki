@@ -85,6 +85,8 @@ In the file, you'd put the URL:
 
 You may want to do this if the mod author asks you to redirect downloads to his or her own site, as it may record statistics.
 
+**Note:** You need to make sure that the .jar that you have is the exact same version as the one at the URL, otherwise the launcher may keep redownloading the file because it thinks the downloaded file has been corrupted since last update.
+
 ## Creating a Modpack
 
 Create your own folder and create:
