@@ -73,6 +73,18 @@ As you see, you can simply use the prefix of the file that you want to make opti
 
 **Note:** If you want to make optional features that cover several files (in different places), read [[Optional Features]].
 
+## Download from a Custom  URL
+
+If you have some mod that you want to have the launcher download from a custom URL (other than your website), you can create a ".url.txt" file alongside the .jar, as illustrated below.
+
+![Custom URL](http://i.imgur.com/Jif53Nc.png)
+
+In the file, you'd put the URL:
+
+![URL](http://i.imgur.com/o9x2aV2.png)
+
+You may want to do this if the mod author asks you to redirect downloads to his or her own site, as it may record statistics.
+
 ## Creating a Modpack
 
 Create your own folder and create:
