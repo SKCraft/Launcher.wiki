@@ -1,6 +1,8 @@
 ## Requirements
 
-First, you need to [download and install the JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (Java Development Kit).
+You need to [download and install the JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (Java Development Kit) on your computer.
+
+In addition, you need a website to host the modpack's files. Dropbox will not work.
 
 ## Compiling the Launcher
 
