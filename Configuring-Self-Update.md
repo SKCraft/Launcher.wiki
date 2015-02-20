@@ -45,7 +45,10 @@ launcherClass=com.skcraft.launcher.Launcher
 latestUrl=http://update.skcraft.com/quark/launcher/latest.json
 ```
 
-You will want to change the folder names and the the URL to `latest.json`.
+* "homeFolderWindows" is the folder in "My Documents" (i.e. `C:\Users\Name\Documents\Example Launcher`)
+* "homeFolder" is the folder in the user's home folder (i.e. `/home/.examplelauncher`)
+* "launcherClass" does not need to be changed unless you are using the [[Fancy Launcher]]
+* "latestUrl" should point to `latest.json` on your website
 
 ## Recompiling
 
