@@ -11,6 +11,7 @@ Further reading:
 
 * [[Deploying Server Modpacks]]
 * [[Fancy Launcher]]
+* [[Using an IDE]] (Eclipse, IntelliJ)
 * [[Getting Help]]
 
 ***
