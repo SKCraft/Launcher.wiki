@@ -2,8 +2,78 @@ The fancy launcher can be found in `launcher-fancy`. It is identical to the regu
 
 ![The Skin](https://github.com/SKCraft/Launcher/raw/master/readme/launcher_skinned.png)
 
-The skin is currently defined in [FancyLauncher.java](https://github.com/SKCraft/Launcher/blob/master/launcher-fancy/src/main/java/com/skcraft/launcher/FancyLauncher.java) and it corresponds to one of the skins available from the [Substance library](https://insubstantial.github.io/insubstantial/substance/docs/skins/overview.html).
+The background image can found in `launcher-fancy/src/main/resources/com/skcraft/launcher`.
 
-It uses Java's own skinning system, which is frankly a pain to use, but Substance provides a base skin to work from.
+## News Page
 
-Substance adds about 2 megabytes to the file size of the launcher.
+The news page uses a transparent background so that the launcher background shows through. This can be achieved simply by not specifying a background color on the page.
+
+Example code to reproduce the news page seen in the screenshot above is listed below.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>News Page</title>
+<style>
+body {
+    color: #999999;
+    font-family: 'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    font-size: 12pt;
+}
+.logo {
+    padding: 0 0 12px 0;
+}
+.block {
+    width: 90%;
+    padding: 12px;
+    margin: 0 0 10px 0;
+    background: url(block_bg.png);
+}
+h1 {
+    font-size: 100%;
+    color: #4bb7b9;
+    margin: 0 0 8px 0;
+    padding: 0;
+}
+ul {
+    margin: 0;
+    padding: 0 0 0 15px;
+}
+li {
+    margin: 0;
+    padding: 0;
+}
+</style>
+</head>
+<body>
+<div class="logo">
+    <img src="logo.png">
+</div>
+
+<div class="block">
+    <h1>THE CURRENT CHATTER</h1>
+
+    <ul>
+        <li>The new public ranch at spawn has been renovated.</li>
+        <li>You can now buy apples for cheap at the market.</li>
+        <li>The rail network has been expanded substantially.</li>
+        <li>A new mob, the Skydragon, has appeared on Vincent.</li>
+        <li>The Vincent server has been updated to Minecraft 1.2!</li>
+    </ul>
+</div>
+
+<div class="block">
+    <h1>TEAMSPEAK</h1>
+
+    Join our teamspeak channel! <strong>ts.example.com</strong>
+</div>
+</body>
+</html>
+```
+
+## Disadvantages
+
+The fancy version adds about 2 megabytes to the file size of the launcher and also consumes more memory.
