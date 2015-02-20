@@ -70,6 +70,8 @@ Recompile the launcher (by running `gradlew clean build`).
 
 In `launcher/build/libs/`, start the launcher by double clicking the `-all.jar` file.
 
+![Launcher Binary](http://i.imgur.com/zFaIEow.png)
+
 If everything worked correctly, you should see "Light Modpack" and "Heavy Modpack" on the left. Double click one of the modpacks, enter your Minecraft account, and see if the game loads. 
 
 ![Launcher](http://i.imgur.com/hwWenPu.png)
