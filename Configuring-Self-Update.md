@@ -71,4 +71,4 @@ Whenever you want to push an update:
 3. Upload the pack-compressed version of your .jar.
 4. Update the version number and URL in `latest.json`.
 
-
+You never should need to update the bootstrapper.
