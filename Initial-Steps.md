@@ -78,6 +78,8 @@ If everything worked correctly, you should see "Light Modpack" and "Heavy Modpac
 
 If you view the `launcher/build/libs/` folder now, you will find a bunch of launcher files (`accounts.dat`, `config.json`, etc.). This is because the launcher, alone, uses the current folder to store data. Later on, we will set up the bootstrap program to fix this (although you are free to use the launcher like this too).
 
+![Extra Files](http://i.imgur.com/xIddb4R.png)
+
 **Doesn't work?** See [[Getting Help]].
 
 ## Next Steps
