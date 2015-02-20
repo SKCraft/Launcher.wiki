@@ -2,7 +2,17 @@ The fancy launcher can be found in `launcher-fancy`. It is identical to the regu
 
 ![The Skin](https://github.com/SKCraft/Launcher/raw/master/readme/launcher_skinned.png)
 
-The background image can found in `launcher-fancy/src/main/resources/com/skcraft/launcher`.
+## Usage
+
+Simply use the fancy launcher instead of the regular launcher.
+
+If you are using the bootstrapper, you will also need to change the "launcherClass" property in the bootstrap properties file to:
+
+```ini
+launcherClass=com.skcraft.launcher.FancyLauncher
+```
+
+The background image can changed in `launcher-fancy/src/main/resources/com/skcraft/launcher`.
 
 ## News Page
 
