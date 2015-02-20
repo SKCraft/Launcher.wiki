@@ -10,6 +10,7 @@ Tutorial
 Further reading:
 
 * [[Deploying Server Modpacks]]
+* [[Launcher Arguments]]
 * [[Fancy Launcher]]
 * [[Using an IDE]] (Eclipse, IntelliJ)
 * [[Getting Help]]
