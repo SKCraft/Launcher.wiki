@@ -47,7 +47,11 @@ You will want to change the folder names and the the URL to `latest.json`.
 
 Recompile the entire launcher again (using `gradlew clean build`).
 
-Double click the `-all.jar` file in `launcher-bootstrap/build/libs` to make sure it works. Check your home folder (BSD/Linux/Mac OS X users) or `My Documents` (Windows users) to see the folder name that you used.
+Double click the `-all.jar` file in `launcher-bootstrap/build/libs` to make sure it works.
+
+Check your home folder (BSD/Linux/Mac OS X users) or `My Documents` (Windows users) to see the folder name that you used.
+
+![My Documents](http://i.imgur.com/aYLSbo2.png)
 
 If everything works, you are done! Give players a copy of the bootstrapper `-all.jar` file.
 
