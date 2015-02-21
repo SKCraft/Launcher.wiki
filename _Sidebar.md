@@ -19,6 +19,6 @@ Further reading:
 * [[Using an IDE]] (Eclipse, IntelliJ)
 * [[Getting Help]]
 
-[![Support Me on Patreon](https://i.imgur.com/Sg03Bzc.png)](https://www.patreon.com/sk89q)
-
 ***
+
+[![Support Me on Patreon](https://i.imgur.com/Sg03Bzc.png)](https://www.patreon.com/sk89q)
