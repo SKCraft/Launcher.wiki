@@ -1,7 +1,8 @@
 The bootstrap program:
 
 1. Downloads the launcher from your website.
-2. Updates the launcher automatically.
+2. Chooses a standard folder to store the launcher's files (in My Documents or the home folder).
+3. Updates the launcher automatically.
 
 ## latest.json
 
