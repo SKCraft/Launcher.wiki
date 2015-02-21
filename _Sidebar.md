@@ -14,6 +14,7 @@ Further reading:
 * [[Portable Mode]]
 * [[Fancy Launcher]]
 * [[Localization]]
+* [[Hidden Modpacks]]
 * [[Using an IDE]] (Eclipse, IntelliJ)
 * [[Getting Help]]
 
