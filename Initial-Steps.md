@@ -4,6 +4,14 @@ You need to [download and install the JDK](http://www.oracle.com/technetwork/jav
 
 In addition, you need a website to host the modpack's files. Dropbox will not work.
 
+### What You Need to Know
+
+These guides are written with the expectation that have basic knowledge of using your computer but with **no** experience with Java or running command prompt.
+
+It is also recommended that you edit any files mentioned with a proper code editor. Windows can use [Notepad++](http://notepad-plus-plus.org/), which is free and easy to use. If you use Notepad, you may find files appearing as if they were only one line.
+
+If you feel that any section is too hard to understand, please see [[Getting Help]].
+
 ## Compiling the Launcher
 
 1. Download the source code either by either [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) or [cloning the repository with Git](https://github.com/SKCraft/Launcher).
