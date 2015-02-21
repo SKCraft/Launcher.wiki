@@ -13,6 +13,7 @@ Further reading:
 * [[Launcher Arguments]]
 * [[Portable Mode]]
 * [[Fancy Launcher]]
+* [[Internationalization]]
 * [[Using an IDE]] (Eclipse, IntelliJ)
 * [[Getting Help]]
 
