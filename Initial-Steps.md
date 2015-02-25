@@ -27,7 +27,7 @@ If all goes well, you will find several .jars that will have been just made.
 
 * In `launcher/build/libs/` will be the launcher itself. Try double clicking the file ending in "-all.jar" and the launcher should open.
 * In `launcher-fancy/build/libs/` will be a fancier version of the launcher.
-* In `launcher-builder/build/libs/` will be a tool you will u se to generate modpacks. 
+* In `launcher-builder/build/libs/` will be a tool you will use to generate modpacks. 
 * In `launcher-bootstrap/build/libs/` will be the program you actually give to players to download. For now, ignore this project.
 
 Keep terminal or command prompt open for now.
