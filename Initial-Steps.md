@@ -6,7 +6,7 @@ In addition, you need a website to host the modpack's files. Dropbox will not wo
 
 ### What You Need to Know
 
-These guides are written with the expectation that have basic knowledge of using your computer but with **no** experience with Java or running command prompt.
+These guides are written with the expectation that you have basic knowledge of using your computer but with **no** experience with Java or running command prompt.
 
 It is also recommended that you edit any files mentioned with a proper code editor. Windows users can use [Notepad++](http://notepad-plus-plus.org/), which is free and easy to use.
 
