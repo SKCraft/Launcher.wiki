@@ -18,7 +18,7 @@ If you feel that any section is too hard to understand, please see [[Getting Hel
 
 ## Compiling the Launcher
 
-1. Download the source code either by either [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) or [cloning the repository with Git](https://github.com/SKCraft/Launcher).
+1. Download the source code either by either [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) or [cloning the repository with Git](https://github.com/SKCraft/Launcher) (not trivial).
 2. Open terminal or command prompt and navigate to the directory.
 	* Windows users: Hold down your SHIFT key, right click the folder that contains "build.gradle", and click "Open command window here".
 3. Type and press ENTER:
