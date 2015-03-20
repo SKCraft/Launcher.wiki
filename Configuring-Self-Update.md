@@ -19,6 +19,8 @@ The file looks like:
 
 The version should correspond to the version in `build.gradle` (in the source code). Change "4.0.1" to whatever version is in `build.gradle` at the moment.
 
+You can also change the version to `build.gradle` to whatever you want. Unlike the package/modpack version, this version **must** be a proper version string (X.Y.Z), and you should always increase it. Note that 1.1.10 is greater than 1.1.9, and 1.2.0 is greater than both 1.1.9 and 1.1.10.
+
 ## Creating the .jar.pack
 
 Take the launcher file and run it through the [pack200 tool](http://docs.oracle.com/javase/7/docs/technotes/tools/share/pack200.html) that comes with the JDK. Upload this to the website and also change the URL in latest.json (also on your site).
