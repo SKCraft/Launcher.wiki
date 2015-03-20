@@ -4,7 +4,7 @@ You need to [download and install the JDK](http://www.oracle.com/technetwork/jav
 
 In addition, you need a website to host the modpack's files. 
 
-The host can be simple. It does **not** need "scripting support." If you can upload a folder to the site and then access the files (in the same folder names), then you should be OK.
+The host can be simple. It does **not** need "scripting support" (like PHP, Perl, CGI, Ruby, etc.), although PHP support is a plus. If you can upload a folder to the site and then access the files (with the same folder names), then you should be OK.
 
 Dropbox will **not** work.
 
