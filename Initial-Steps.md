@@ -2,7 +2,11 @@
 
 You need to [download and install the JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (Java Development Kit) on your computer.
 
-In addition, you need a website to host the modpack's files. Dropbox will not work.
+In addition, you need a website to host the modpack's files. 
+
+The host can be simple. It does **not** need "scripting support." If you can upload a folder to the site and then access the files (in the same folder names), then you should be OK.
+
+Dropbox will **not** work.
 
 ### What You Need to Know
 
