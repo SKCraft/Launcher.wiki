@@ -9,6 +9,8 @@ Check out the `sample-files` folder for two modpacks:
 
 ### Explanation
 
+In the folder for each modpack, you will find:
+
 * `modpack.json` has basic information about the modpack:
 	* "name" is the **folder** name for the modpack on the client, so it should **not** contain any funky symbols
 	* "title" can be anything, however, and it is the name of the modpack shown in the client
