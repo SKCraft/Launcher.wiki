@@ -65,7 +65,7 @@ latestUrl=http://example.com/latest.json
 
 If everything works, you are done! Give players a copy of the bootstrapper `-all.jar` file.
 
-Tip: Use something like [launch4j](http://launch4j.sourceforge.net/) to make an .exe file for Windows users.
+Tip: Use something like [launch4j](http://launch4j.sourceforge.net/) to make an .exe file for Windows users. Be aware that Internet Explorer and Chrome will consider an .exe untrustworthy unless it either has been (1) downloaded many, many times or (2) it has been digitally signed (however, you have to pay for a "code signing certificate").
 
 ## Pushing Launcher Updates
 
