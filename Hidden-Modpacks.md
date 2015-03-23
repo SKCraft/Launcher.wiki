@@ -4,7 +4,7 @@ It is possible to create modpacks that only appear if the user enters a special 
 
 You must be using a web host with scripting support. Dropbox will **not** work.
 
-It is a definite plus to know programming here.
+While an example PHP script is provided below, it is best if you know some programming.
 
 ## Setup
 
