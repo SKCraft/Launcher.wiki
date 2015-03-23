@@ -4,7 +4,7 @@ You need to [download and install the JDK](http://www.oracle.com/technetwork/jav
 
 In addition, you need a website to host the modpack's files. Scripting support (PHP, Ruby, etc.) is **not** required.
 
-If you have no website, [Dropbox](http://www.dropbox.com/) will probably work but you must (1) use the "Public" folder and (2) use the URL that starts with `https://dl.dropboxusercontent.com/u/00000/` (where 00000 is your user ID, which you must obtain somehow). Dropbox is ideal for small groups of friends.
+If you have no website, [Dropbox](http://www.dropbox.com/) will work for small groups of friends, but you must (1) use the "Public" folder and (2) use the URL that starts with `https://dl.dropboxusercontent.com/u/00000/` (where 00000 is your user ID, which you must obtain somehow). The "Share Folder" feature will not work because it generates unique and unpredictable URLs for every file.
 
 ### What You Need to Know
 
@@ -47,6 +47,8 @@ Try visiting the following URLs, where `http://example.com` is your site instead
 * `http://example.com/news.html`
 * `http://example.com/packages.json`
 * `http://example.com/latest.json`
+
+(If you are using Dropbox, remember that the links must start with `https://dl.dropboxusercontent.com/u/00000/`.)
 
 ![News Page Example](http://i.imgur.com/13XsSOI.png)
 
