@@ -67,7 +67,7 @@ If everything works, you are done! Give players a copy of the bootstrapper `-all
 
 ## Distributing Executables
 
-Releasing a .jar does require that the user already have Java installed already, and it also means that your application does not have a proper icon. You can instead release an .exe for Windows and an .app for Mac OS X.
+Most users will be able to double click .jars to run them if they have Java installe), but and it also means that your application does not have a proper icon. To fix that problem, and also to detect whether Java is installed first, you can wrap the .jar into an .exe for Windows and an .app for Mac OS X.
 
 ### For Windows
 
