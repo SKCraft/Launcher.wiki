@@ -19,7 +19,7 @@ If you have no website, [Dropbox](http://www.dropbox.com/) will work for small g
 1. Download the source code either by either [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) (easy) or [cloning the repository with Git](https://github.com/SKCraft/Launcher) (not trivial).
 2. Open terminal or command prompt and navigate to the directory.
 	* Windows users: Hold down your SHIFT key, right click the folder that contains "build.gradle", and click "Open command window here".
-3. Type and press ENTER:
+3. Run the appropriate command listed below:
 	* Windows: ``gradlew clean build``
 	* Linux/BSD/Mac OSX: ``./gradlew clean build``
 
