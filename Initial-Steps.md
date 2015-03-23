@@ -2,17 +2,17 @@
 
 These guides are written with the expectation that you have basic knowledge of using your computer but with **no** experience with Java or running command prompt.
 
-It is also recommended that you edit any files mentioned with a proper code editor. Windows users can use [Notepad++](http://notepad-plus-plus.org/), which is free and easy to use.
-
 If you feel that any section is too hard to understand, please see [[Getting Help]].
 
 ## Requirements
 
 You need to [download and install the JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (Java Development Kit) on your computer.
 
-In addition, you need a website to host the modpack's files. Scripting support (PHP, Ruby, etc.) is **not** required.
+In addition, you need a website to host the modpack's files. Scripting support (PHP, Ruby, etc.) is optional, though PHP support is a plus.
 
-If you have no website, [Dropbox](http://www.dropbox.com/) will work for small groups of friends, but you must (1) use the "Public" folder and (2) use the URL that starts with `https://dl.dropboxusercontent.com/u/00000/` (where 00000 is your user ID, which you must obtain somehow). The "Share Folder" feature will not work because it generates unique and unpredictable URLs for every file.
+If you have no website, [Dropbox](http://www.dropbox.com/) will work for small groups of friends or family, but you must (1) use the "Public" folder and (2) use the URL that starts with `https://dl.dropboxusercontent.com/u/00000/` (where 00000 is your user ID, which you must obtain somehow). The "Share Folder" feature will not work because it generates unique and unpredictable URLs for every file.
+
+It is also recommended that you edit any files mentioned with a proper code editor. Windows users can use [Notepad++](http://notepad-plus-plus.org/), which is free and easy to use.
 
 ## Compiling the Launcher
 
