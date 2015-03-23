@@ -4,7 +4,7 @@ The fancy launcher can be found in `launcher-fancy`. It is identical to the regu
 
 ## Usage
 
-Simply use the fancy launcher instead of the regular launcher.
+Simply use the fancy launcher's .jar instead of the regular launcher's .jar.
 
 If you are using the bootstrapper, you will also need to change the "launcherClass" property in the bootstrap properties file to:
 
@@ -19,6 +19,9 @@ The background image can changed in `launcher-fancy/src/main/resources/com/skcra
 The news page uses a transparent background so that the launcher background shows through. This can be achieved simply by not specifying a background color on the page.
 
 Example code to reproduce the news page seen in the screenshot above is listed below.
+
+* `block_bg.png` is a translucent solid color PNG because CSS transparent backgrounds don't seem to work with Java's web browser.
+* `logo.png` is the logotype image with a transparent background.
 
 ```html
 <!DOCTYPE html>
