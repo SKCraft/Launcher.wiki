@@ -1,4 +1,4 @@
-### What You Need to Know
+## What You Need to Know
 
 These guides are written with the expectation that you have basic knowledge of using your computer but with **no** experience with Java or running command prompt.
 
