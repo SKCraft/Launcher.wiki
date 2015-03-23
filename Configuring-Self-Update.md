@@ -65,9 +65,17 @@ latestUrl=http://example.com/latest.json
 
 If everything works, you are done! Give players a copy of the bootstrapper `-all.jar` file.
 
-Tip: Use something like [launch4j](http://launch4j.sourceforge.net/) to make an .exe file for Windows users. Be aware that Internet Explorer and Google Chrome will consider an .exe untrustworthy unless it either has been (1) downloaded many, many times or (2) it has been [digitally signed](https://stackoverflow.com/questions/252226/signing-a-windows-exe-file) (however, you have to pay for a "code signing certificate").
+## Distributing Executables
 
-If you don't plan to sign your .exe, be aware that the download count is specific to each version of the .exe, so if you release a new version, the download count will be reset. For that reason, you should be using the bootstrapper because it's an .exe that you will rarely need to update. You can still deploy launcher updates as frequently as you want, though it does not add towards the download count either.
+Releasing a .jar does require that the user already have Java installed already, and it also means that your application does not have a proper icon. You can instead release an .exe for Windows and an .app for Mac OS X.
+
+### For Windows
+
+Use something like [launch4j](http://launch4j.sourceforge.net/), [WinRun4J](http://winrun4j.sourceforge.net/), [Excelsior JET](http://www.excelsiorjet.com/), or [JSmooth](http://jsmooth.sourceforge.net/) to wrap a .jar into an .exe.
+
+Be aware that Internet Explorer and Google Chrome will consider an .exe untrustworthy unless it either has been (1) downloaded many, many times or (2) it has been [digitally signed](https://stackoverflow.com/questions/252226/signing-a-windows-exe-file) (however, you have to pay for a "code signing certificate").
+
+If you don't plan to sign your .exe, know that the download count is specific to each version of the .exe, so if you release a new version, the download count will be reset. For that reason, you should be using the bootstrapper because it's an .exe that you will rarely need to update. With the bootstrapper, you can still deploy launcher updates as frequently as you want.
 
 ## Pushing Launcher Updates
 
