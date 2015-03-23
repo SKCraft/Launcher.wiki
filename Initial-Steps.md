@@ -4,7 +4,7 @@ You need to [download and install the JDK](http://www.oracle.com/technetwork/jav
 
 In addition, you need a website to host the modpack's files. Scripting support (PHP, Ruby, etc.) is **not** required.
 
-If you have no website, [Dropbox](http://www.dropbox.com/) will probably work but you must (1) use the "Public" folder and (2) use the URL that starts with `https://dl.dropboxusercontent.com/u/00000/` (where 00000 is your user ID, which you must obtain somehow).
+If you have no website, [Dropbox](http://www.dropbox.com/) will probably work but you must (1) use the "Public" folder and (2) use the URL that starts with `https://dl.dropboxusercontent.com/u/00000/` (where 00000 is your user ID, which you must obtain somehow). Dropbox is ideal for small groups of friends.
 
 ### What You Need to Know
 
