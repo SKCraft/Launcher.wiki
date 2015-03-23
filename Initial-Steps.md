@@ -2,11 +2,9 @@
 
 You need to [download and install the JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (Java Development Kit) on your computer.
 
-In addition, you need a website to host the modpack's files. 
+In addition, you need a website to host the modpack's files. Scripting support (PHP, Ruby, etc.) is **not** required.
 
-The host can be simple. It does **not** need "scripting support" (like PHP, Perl, CGI, Ruby, etc.), although PHP support is a plus. If you can upload a folder to the site and then access the files (with the same folder names), then you should be OK.
-
-Dropbox will **not** work.
+If you have no website, [Dropbox](http://www.dropbox.com/) will probably work but you must (1) use the "Public" folder and (2) use the URL that starts with `https://dl.dropboxusercontent.com/u/00000/` (where 00000 is your user ID, which you must obtain somehow).
 
 ### What You Need to Know
 
