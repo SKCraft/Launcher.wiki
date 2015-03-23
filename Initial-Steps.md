@@ -40,7 +40,7 @@ Keep terminal or command prompt open for now.
 
 Now that you've successfully compiled the launcher, before we make any modpacks, let's start with some sample files.
 
-Find the `sample-files/upload/` folder and upload its contents to your website.
+Find the `sample-files/upload/` folder and upload its contents to your website. If you are using Dropbox, upload somewhere to your Public folder (it can be in a subfolder).
 
 Try visiting the following URLs, where `http://example.com` is your site instead:
 
@@ -48,7 +48,7 @@ Try visiting the following URLs, where `http://example.com` is your site instead
 * `http://example.com/packages.json`
 * `http://example.com/latest.json`
 
-(If you are using Dropbox, remember that the links must start with `https://dl.dropboxusercontent.com/u/00000/`.)
+(If you are using Dropbox, remember that the links must start with `https://dl.dropboxusercontent.com/u/00000/` where 00000 is your user ID.)
 
 ![News Page Example](http://i.imgur.com/13XsSOI.png)
 
