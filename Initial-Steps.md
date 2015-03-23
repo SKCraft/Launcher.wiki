@@ -16,8 +16,8 @@ It is also recommended that you edit any files mentioned with a proper code edit
 
 ## Compiling the Launcher
 
-1. Download the source code either by either [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) (easy) or [cloning the repository with Git](https://github.com/SKCraft/Launcher) (not trivial).
-2. Open terminal or command prompt and navigate to the directory.
+1. Download the source code by [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) (easy) or [cloning the repository with Git](https://github.com/SKCraft/Launcher) (not trivial).
+2. Open terminal or command prompt and navigate to the directory containing the source code.
 	* Windows users: Hold down your SHIFT key, right click the folder that contains "build.gradle", and click "Open command window here".
 3. Run the appropriate command listed below:
 	* Windows: ``gradlew clean build``
