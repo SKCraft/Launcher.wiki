@@ -1,5 +1,13 @@
 It is possible to create modpacks that only appear if the user enters a special "key."
 
+## Requirements
+
+You must be using a web host with scripting support. Dropbox will **not** work.
+
+It is a definite plus to know programming here.
+
+## Setup
+
 In `launcher.properties` is a `packageListUrl` parameter. It can have a "%s" that will be replaced with a (URL-encoded) copy of the game key that the user can set in the settings.
 
 For example, if the properties file had this:
