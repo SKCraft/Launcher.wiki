@@ -179,7 +179,11 @@ To update it, add you modpack to the list, possibly removing the others:
 }
 ```
 
-## How to Do Updates
+## Testing
+
+Run the launcher (the `-all.jar` in `launcher/build/libs`) and see if your newly created modpack works.
+
+## How to Do Modpack Updates
 
 To do updates:
 
@@ -204,4 +208,4 @@ At this point,
 * You may want to replace all the images in `launcher/src/main/resources/com/skcraft/launcher/` if you have not done so yet.
 * You may want to change the name of the launcher in `launcher/src/main/resources/com/skcraft/launcher/lang/Launcher.properties` if you have not done so yet.
 
-You can now release the launcher, but you may want to use the bootstrapper instead which can handle self-updating of the launcher. See [[Configuring-Self-Update]].
+You can now release the launcher (the `-all.jar` in `launcher/build/libs`), but you may want to use the bootstrapper instead which can handle self-updating of the launcher. See [[Configuring-Self-Update]].
