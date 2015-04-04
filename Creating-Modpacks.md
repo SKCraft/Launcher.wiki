@@ -20,6 +20,8 @@ In the folder for each modpack, you will find:
 * `loaders/` contains various **installers** (NOT -universal versions) of mod loaders, like Forge, LiteLoader, etc. Put nothing in here for a "vanilla modpack."
 * `src/` is what will go on the user's computer for the modpack.
 
+**Updating from an old launcher version?** Make sure to remove `version.json` because the modpack tool generates it automatically now. If you leave it, the modpack tool will use your version file instead, and you may encounter problems if your file is incorrect.
+
 ### Client and Server Files
 
 Because the launcher handles both server and client modpacks, there needs to be a way for you to tell the launcher which ones are server-only and which ones are client-only.
