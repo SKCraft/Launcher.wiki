@@ -16,10 +16,10 @@ It is also recommended that you edit any files mentioned with a proper code edit
 
 ## Compiling the Launcher
 
-1. Download the source code by [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) (easy) or [cloning the repository with Git](https://github.com/SKCraft/Launcher) (not trivial).
+1. Download the source code by [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) (easy) or [cloning the repository with Git](https://github.com/SKCraft/Launcher) (best for developers).
 2. Open terminal or command prompt and navigate to the directory containing the source code.
 	* Windows users: Hold down your SHIFT key, right click the folder that contains "build.gradle", and click "Open command window here".
-3. Run the appropriate command listed below:
+3. From the list below, run the appropriate command:
 	* Windows: ``gradlew clean build``
 	* Linux/BSD/Mac OSX: ``./gradlew clean build``
 
@@ -54,7 +54,7 @@ Try visiting the following URLs, where `http://example.com` is your site instead
 
 Do the pages load (or ask you to download)? If good, continue on.
 
-**Do you have PHP on the server?** Try `http://example.com/packages.php` to see if it works.
+**Do you have PHP on the server?** Try `http://example.com/packages.php` to see if it works. How do you tell? It should **not** ask you to download a file, nor should you see `<?php` in your browser. You don't need PHP — it just makes one step easier.
 
 **Unable to make the sample files load on your website?** See [[Getting Help]].
 
