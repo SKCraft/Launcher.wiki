@@ -8,4 +8,4 @@ However, the selected combination of Minecraft, Forge, and other mods that you h
 
 Reportedly no. We have personally not tried to make them work.
 
-Minecraft versions prior to MC 1.6 were launched and modded differently.
+Minecraft versions prior to MC 1.6 were launched and modded differently, and while the launcher does support this older method, it does not current extra workarounds to make these modpacks work yet.
