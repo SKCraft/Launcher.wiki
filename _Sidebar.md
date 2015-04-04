@@ -9,6 +9,7 @@ Tutorial
 
 Further reading:
 
+* [[Common Problems]]
 * [[Deploying Server Modpacks]]
 * [[Launcher Arguments]]
 * [[Portable Mode]]
