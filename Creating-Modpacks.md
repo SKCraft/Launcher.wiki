@@ -77,7 +77,7 @@ How do you name these files? Since the .jar is `CoolGrass-1.0.jar`, you can name
 
 As you see, you can simply use the prefix of the file that you want to make optional.
 
-**Note:** If you want to make optional features that cover several files (in different places), read [[Optional Features]].
+**Note:** If you want to make optional features that cover several files (in different places), read [[Optional Features]]. However, you can't have one feature depend on a second feature at the moment.
 
 ## Download from a Custom  URL
 
