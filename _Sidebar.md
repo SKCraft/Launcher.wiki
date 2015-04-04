@@ -18,7 +18,7 @@ Further reading:
 * [[Localization]]
 * [[News Page Guide]]
 * [[Hidden Modpacks]]
-* [[Custom JAR]]
+* [[Custom JAR]] (.jar mods)
 * [[Using an IDE]] (Eclipse, IntelliJ)
 * [[Getting Help]]
 
