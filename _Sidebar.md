@@ -9,6 +9,7 @@ Tutorial
 
 Further reading:
 
+* [[FAQ]]
 * [[Common Problems]]
 * [[Deploying Server Modpacks]]
 * [[Launcher Arguments]]
