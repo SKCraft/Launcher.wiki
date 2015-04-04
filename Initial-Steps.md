@@ -2,6 +2,8 @@
 
 These guides are written with the expectation that you have basic knowledge of using your computer but with **no** experience with Java or running command prompt.
 
+Hopefully you also know whether your computer is Windows, Linux/BSD, or Mac OS X.
+
 If you feel that any section is too hard to understand, please see [[Getting Help]].
 
 ## Requirements
@@ -18,7 +20,7 @@ It is also recommended that you edit any files mentioned with a proper code edit
 
 1. Download the source code by [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) (easy) or [cloning the repository with Git](https://github.com/SKCraft/Launcher) (best for developers).
 2. Open terminal or command prompt and navigate to the directory containing the source code.
-	* Windows users: Hold down your SHIFT key, right click the folder that contains "build.gradle", and click "Open command window here".
+	* Windows: Hold down your SHIFT key, right click the folder that contains "build.gradle", and click "Open command window here".
 3. From the list below, run the appropriate command:
 	* Windows: ``gradlew clean build``
 	* Linux/BSD/Mac OSX: ``./gradlew clean build``
@@ -54,7 +56,7 @@ Try visiting the following URLs, where `http://example.com` is your site instead
 
 Do the pages load (or ask you to download)? If good, continue on.
 
-**Do you have PHP on the server?** Try `http://example.com/packages.php` to see if it works. How do you tell? It should **not** ask you to download a file, nor should you see `<?php` in your browser. You don't need PHP — it just makes one step easier.
+**Do you have PHP on the server?** Try `http://example.com/packages.php` to see if it works. How do you tell? It should **not** ask you to download a file, nor should it show `<?php` in your browser. You strictly don't need PHP — it just means one less file to edit later.
 
 **Unable to make the sample files load on your website?** See [[Getting Help]].
 
@@ -80,13 +82,15 @@ selfUpdateUrl=http://example.com/latest.json
 
 ## Testing the Changes
 
-Recompile the launcher (by running `gradlew clean build`).
+Recompile the launcher in your command prompt/terminal (by running `gradlew clean build`).
 
-In `launcher/build/libs/`, start the launcher by double clicking the `-all.jar` file.
+After it's done, go to the folder `launcher/build/libs/` and start the launcher by double clicking the `-all.jar` file.
 
 ![Launcher Binary](http://i.imgur.com/zFaIEow.png)
 
 If everything worked correctly, you should see "Light Modpack" and "Heavy Modpack" on the left. Double click one of the modpacks, enter your Minecraft account, and see if the game loads. 
+
+**Get a 'you don't own Minecraft' message?** A few people have gotten this, but it's usually because of an incorrect login email address or password. If you are 100% sure that you have the right login, [report a bug](https://github.com/SKCraft/Launcher/issues).
 
 ![Launcher](http://i.imgur.com/hwWenPu.png)
 
