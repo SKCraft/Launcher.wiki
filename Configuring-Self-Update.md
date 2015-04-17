@@ -74,6 +74,8 @@ There are two ways to solve the problem:
 1. Create .exe and .app wrappers for Windows and Mac OS X.
 2. Create an installer that automatically installs Java and sets up shortcuts.
 
+Since most of your players will have Java installed already (they are, after all, Minecraft players), releasing just a .jar is perfectly reasonable as well.
+
 ### .exe Wrapper
 
 There are several tools that create an .exe from a .jar:
