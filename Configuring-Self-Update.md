@@ -111,17 +111,17 @@ If you prefer creating an installer, there are many options available to you. Th
 
 Some tools can _target_ Windows, Mac OS X, and Linux all in one go. Other tools can only create an installer for one platform. When looking for an installer, look out for its support of Java applications. For example, support for running .jar files is important, as well as the ability to automatically download and install the JRE.
 
-Windows has a built-in installer framework called Windows Installer, whose files are often identified with an .msi extension. Some Windows-targetting installer builders use this framework, while others don't.
+Windows has a built-in installer framework called Windows Installer, whose files are often identified with an .msi extension. Some Windows-targeted installer builders use this framework, while others don't.
 
 * Windows target:
-** [NSIS](http://nsis.sourceforge.net/Main_Page) is a popular free Windows-target installer builder.
-** [WiX](http://wixtoolset.org/) is a popular .msi-based (Windows-target) installer builder (with a large learning curve).
+    * [NSIS](http://nsis.sourceforge.net/Main_Page) is a popular free Windows-target installer builder.
+    * [WiX](http://wixtoolset.org/) is a popular .msi-based (Windows-target) installer builder (with a large learning curve).
 * Multi-platform target:
-** [IzPack](http://izpack.org/) is an open source installer builder that is built on Java.
-** [install4j](https://www.ej-technologies.com/products/install4j/overview.html) is a commercial installer builder specifically for Java applications.
-** [InstallBuilder](http://installbuilder.bitrock.com/index.html) is a commercial installer builder.
-** [Advanced Installer](http://www.advancedinstaller.com/) is a popular commercial installer builder.
-** [InstallShield](http://www.installshield.com/) is a popular commercial installer builder.
+    * [IzPack](http://izpack.org/) is an open source installer builder that is built on Java.
+    * [install4j](https://www.ej-technologies.com/products/install4j/overview.html) is a commercial installer builder specifically for Java applications.
+    * [InstallBuilder](http://installbuilder.bitrock.com/index.html) is a commercial installer builder.
+    * [Advanced Installer](http://www.advancedinstaller.com/) is a popular commercial installer builder.
+    * [InstallShield](http://www.installshield.com/) is a popular commercial installer builder.
 
 By no means is this an exhaustive list.
 
