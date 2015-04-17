@@ -116,8 +116,8 @@ Some tools can _target_ Windows, Mac OS X, and Linux all in one go. Other tools 
 Windows has a built-in installer framework called Windows Installer, whose files are often identified with an .msi extension. Some Windows-targeted installer builders use this framework, while others don't.
 
 * Windows target:
-    * [NSIS](http://nsis.sourceforge.net/Main_Page) is a popular free Windows-target installer builder.
-    * [WiX](http://wixtoolset.org/) is a popular .msi-based (Windows-target) installer builder (with a large learning curve).
+    * [NSIS](http://nsis.sourceforge.net/Main_Page) is a popular free Windows-target installer builder, although it requires editing NSIS scripts.
+    * [WiX](http://wixtoolset.org/) is a popular .msi-based (Windows-target) installer builder, but it has a large learning curve)
 * Multi-platform target:
     * [IzPack](http://izpack.org/) is an open source installer builder that is built on Java.
     * [install4j](https://www.ej-technologies.com/products/install4j/overview.html) is a commercial installer builder specifically for Java applications.
