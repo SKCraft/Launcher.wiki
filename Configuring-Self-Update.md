@@ -67,20 +67,39 @@ If everything works, you are done! Give players a copy of the bootstrapper `-all
 
 ## Distributing Executables
 
-While you can release a .jar file and it will work for most users, it comes with two downfalls: (1) if the user doesn't have Java installed, then it will simply not work; and (2) you do not have an icon for your application.
+While you can provide the .jar for download, it comes with two downfalls: (1) the file will be useless if Java is not already installed; and (2) your launcher will have no program icon.
 
 There are two ways to solve the problem:
 
-1. Wrap the .jar into an .exe for Windows and an .app for Mac OS X.
-2. Make an installer program.
+1. Create .exe and .app wrappers for Windows and Mac OS X.
+2. Create an installer that automatically installs Java and sets up shortcuts.
 
-### Making an .exe
+### .exe Wrapper
 
-Use something like [launch4j](http://launch4j.sourceforge.net/), [WinRun4J](http://winrun4j.sourceforge.net/), [Excelsior JET](http://www.excelsiorjet.com/), or [JSmooth](http://jsmooth.sourceforge.net/) to wrap a .jar into an .exe.
+There are several tools that create an .exe from a .jar:
 
-Be aware that Internet Explorer and Google Chrome will consider an .exe untrustworthy unless it either has been (1) downloaded many, many times or (2) it has been [digitally signed](https://stackoverflow.com/questions/252226/signing-a-windows-exe-file) (however, you have to pay for a "code signing certificate").
+* [launch4j](http://launch4j.sourceforge.net/)
+* [WinRun4J](http://winrun4j.sourceforge.net/)
+* [Excelsior JET](http://www.excelsiorjet.com/)
+* [JSmooth](http://jsmooth.sourceforge.net/)
 
-If you don't plan to sign your .exe, know that the download count is specific to each version of the .exe, so if you release a new version, the download count will be reset. For that reason, you should be using the bootstrapper because it's an .exe that you will rarely need to update. With the bootstrapper, you can still deploy launcher updates as frequently as you want.
+The author has personal experience with launch4j and can recommend it, but the other options may work even better.
+
+Later versions of Internet Explorer and Google Chrome will mark executables as untrustworthy by default unless they have been downloaded thousands of times, the executable is downloaded from a trusted website (determined by the company behind each respective browser), or the executable has been been [digitally signed](https://stackoverflow.com/questions/252226/signing-a-windows-exe-file) (which involves the cost of a "code signing certificate"). To run an untrusted executable, the user has to find the hidden "ignore this warning" button.
+
+Signing the executable is the easiest way to prevent these complications, but it does come with monetary costs. If you want to instead rely on your executable accruing many downloads, make sure to use the bootstrapper for your executable. You will probably only ever release one version of the bootstrapper, so you won't ever "clear" the download count. 
+
+With the bootstrapper, you can still release as many *launcher* updates as you want.
+
+### .app Wrapper
+
+Apple provides [tools to create .app bundles](https://developer.apple.com/library/mac/documentation/Java/Conceptual/Java14Development/03-JavaDeployment/JavaDeployment.html) of .jar files.
+
+Windows users without access to Mac OS X can create .zip.app bundles using Maven, Ant and Gradle, but this is outside the scope of the article. Since the launcher is already built using Gradle, modifying the build files to also produce .zip.apps is perhaps the easiest approach. Be aware, however, that the Gradle plugin for building these Mac OS X applications is pretty limited compared to its Maven plugin counterpart, and did not even work for the author.  
+
+### Linux Package
+
+It is possible to build a Linux package for every Linux distribution that you are interested in, but this is outside the scope of the article. It is easiest to just provide the .jar for Linux users.
 
 ## Pushing Launcher Updates
 
