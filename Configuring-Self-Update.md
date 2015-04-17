@@ -85,9 +85,9 @@ There are several tools that create an .exe from a .jar:
 
 The author has personal experience with launch4j and can recommend it, but the other options may work even better.
 
-Later versions of Internet Explorer and Google Chrome will mark executables as untrustworthy by default unless they have been downloaded thousands of times, the executable is downloaded from a trusted website (determined by the company behind each respective browser), or the executable has been been [digitally signed](https://stackoverflow.com/questions/252226/signing-a-windows-exe-file) (which involves the cost of a "code signing certificate"). To run an untrusted executable, the user has to find the hidden "ignore this warning" button.
+**Warning:** Later versions of Internet Explorer and Google Chrome will mark executables as untrustworthy by default unless they have been downloaded thousands of times, the executable is downloaded from a trusted website, or the executable has been been [digitally signed](https://stackoverflow.com/questions/252226/signing-a-windows-exe-file) (which involves the cost of a "code signing certificate"). To run an untrusted executable, the user has to find a hidden "ignore this warning" button.
 
-Signing the executable is the easiest way to prevent these complications, but it does come with monetary costs. If you want to instead rely on your executable accruing many downloads, make sure to use the bootstrapper for your executable. You will probably only ever release one version of the bootstrapper, so you won't ever "clear" the download count. 
+Signing the executable is the easiest solution to this problem, but it does come with monetary costs. If you want to instead rely on your executable accruing many downloads, make sure to use the bootstrapper (and not the launcher) for your executable. Why? Every time you release a new .exe, you start over with a new download count. You never need to update the bootstrapper.
 
 With the bootstrapper, you can still release as many *launcher* updates as you want.
 
@@ -100,6 +100,8 @@ Windows users without access to Mac OS X can create .zip.app bundles using Maven
 ### Linux Package
 
 It is possible to build a Linux package for every Linux distribution that you are interested in, but this is outside the scope of the article. It is easiest to just provide the .jar for Linux users.
+
+[Here's an example of a SKCraft Launcher package for Arch Linux.](https://aur.archlinux.org/packages/skcraft-launcher/) It is specifically for sk89q's server.
 
 ## Pushing Launcher Updates
 
