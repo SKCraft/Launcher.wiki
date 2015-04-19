@@ -42,7 +42,10 @@ Keep terminal or command prompt open for now.
 
 Now that you've successfully compiled the launcher, before we make any modpacks, let's start with some sample files.
 
-Find the `sample-files/upload/` folder and upload its contents to your website. If you are using Dropbox, upload somewhere to your Public folder (it can be in a subfolder).
+Find the `sample-files/upload/` folder and upload its contents to your website.
+
+* If you are using FTP to upload, make sure to upload in "binary mode."
+* If you are using Dropbox, upload somewhere to your Public folder (it can be in a subfolder).
 
 Try visiting the following URLs, where `http://example.com` is your site instead:
 
