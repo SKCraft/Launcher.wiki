@@ -157,6 +157,8 @@ There should be a `upload/` folder now with the generated files.
 
 Upload the contents of `upload/` to your website to the same place that you uploaded `sample-files/upload/` (merging "objects" and "libraries").
 
+**Warning:** If you are using FTP to upload, remember to switch your client to "binary mode." "Auto mode" may also work too if your FTP client is somewhat intelligent. However, "ASCII/text mode" will corrupt all non-text files!
+
 You do not need to worry about conflicts.
 
 ## Updating the Package Listing
