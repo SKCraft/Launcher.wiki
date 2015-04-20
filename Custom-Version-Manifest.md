@@ -20,10 +20,14 @@ When you use the launcher's tools to build the modpack, the manifest is download
 
 This version manifest is embedded into the package manifest, which the launcher later uses.
 
-### Custom Version Manifests
+## Custom Version Manifests
 
 Rather than sourcing the version manifest from Mojang, you can provide your own.
 
 Simply add in a **version.json** file into your modpack's project files. It should go into the root folder, **not** src/.
 
+### From a Mojang Launcher Profile
+
 If you are using a version file from a Mojang launcher profile (that was added by an installer like the Forge installer), you may need to remove some libraries from this file before you can use it. The libraries that need to be removed are the ones that have been added directly into the .jar (like a .jar mod).
+
+In addition, if there are libraries that were added to the version manifest by a installer and they weren't added into the .jar, you will have to host these libraries for download for the launcher.
