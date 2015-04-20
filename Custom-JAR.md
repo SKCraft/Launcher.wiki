@@ -11,3 +11,7 @@ You can normally get unmodified game .jars for Minecraft from the `versions/` fo
 In your modpack's `src/` folder, place your custom .jar inside and name it `custom_jar.jar`. The launcher will automatically use it.
 
 You may want to make the .jar client only (with a `_CLIENT` folder).
+
+### Using .jars a Mojang Launcher Profile
+
+If you are using a .jar that comes from a custom Mojang launcher profile (that was added by running an installer, like the Forge installer), you may need a [[Custom Version Manifest]] too. 
