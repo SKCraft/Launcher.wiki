@@ -16,7 +16,7 @@ Mod loaders like Forge, LiteLoader, and a small minority of other mods make modi
 
 ## Sourcing the Version Manifest
 
-When you use the launcher's tools to build the modpack, the manifest is downloaded from Mojang's server for the selected Minecraft version, and then modifications required by any mod (loader) in the loaders/ folder are applied.
+When you use the launcher's tools to build the modpack, the manifest is downloaded from Mojang's server for the selected Minecraft version, and then modifications required by any mods loaders (or mods) in the loaders/ folder are applied.
 
 This version manifest is embedded into the package manifest, which the launcher later uses.
 
