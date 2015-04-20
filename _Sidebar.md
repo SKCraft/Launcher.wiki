@@ -19,6 +19,7 @@ Further reading:
 * [[News Page Guide]]
 * [[Hidden Modpacks]]
 * [[Custom JAR]] (.jar mods)
+* [[Custom Version Manifest]]
 * [[Using an IDE]] (Eclipse, IntelliJ)
 * [[Getting Help]]
 
