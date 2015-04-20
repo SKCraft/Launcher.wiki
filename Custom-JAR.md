@@ -12,6 +12,6 @@ In your modpack's `src/` folder, place your custom .jar inside and name it `cust
 
 You may want to make the .jar client only (with a `_CLIENT` folder).
 
-### Using .jars a Mojang Launcher Profile
+### Using .jars From a Mojang Launcher Profile
 
 If you are using a .jar that comes from a custom Mojang launcher profile (that was added by running an installer, like the Forge installer), you may need a [[Custom Version Manifest]] too. 
