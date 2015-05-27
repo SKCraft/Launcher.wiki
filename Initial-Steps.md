@@ -91,7 +91,7 @@ After it's done, go to the folder `launcher/build/libs/` and start the launcher 
 
 ![Launcher Binary](http://i.imgur.com/zFaIEow.png)
 
-If everything worked correctly, you should see "Light Modpack" and "Heavy Modpack" on the left. Double click one of the modpacks, enter your Minecraft account, and see if the game loads. 
+If everything worked correctly, you should see "Light Modpack" and "Monster Modpack" on the left. Double click one of the modpacks, enter your Minecraft account, and see if the game loads. 
 
 **Get a 'you don't own Minecraft' message?** A few people have gotten this, but it's usually because of an incorrect login email address or password. If you are 100% sure that you have the right login, [report a bug](https://github.com/SKCraft/Launcher/issues).
 
