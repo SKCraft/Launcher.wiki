@@ -10,6 +10,6 @@ The test launcher will store its files into `stagingtool/launcher/`, while the g
 
 See the HOW_TO_USE.html file for more instructions.
 
-## Upload the Generated Files
+## Uploading the Generated Files
 
 Rather than going through the main tutorial on building the modpack, you could actually just upload the contents of the `www/` folder, though you still have to setup the packaging listing file.
