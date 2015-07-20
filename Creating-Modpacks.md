@@ -1,6 +1,8 @@
+Before we go create a modpack from scratch, let's examine the same ones and see how they are structured.
+
 ## Starting with the Examples
 
-Check out the `sample-files` folder for two modpacks:
+Inside `sample-files`, you will find two example modpacks:
 
 * "lightpack"
 * "monsterpack"
@@ -17,7 +19,7 @@ In the folder for each modpack, you will find:
 	* "gameVersion" is a valid Minecraft version
 	* "launch" -> "flags" is a list of Java flags that will be added by the client
 	* "userFiles" -> "include" specifies the files that will never be overwritten on update
-* `loaders/` contains various **installers** (NOT -universal versions) of mod loaders, like Forge, LiteLoader, etc. Put nothing in here for a "vanilla modpack."
+* `loaders/` contains various **installers** (NOT -universal versions) of mod loaders, like Forge, LiteLoader, etc. This folder is blank if you have a vanilla modpack.
 * `src/` is what will go on the user's computer for the modpack.
 
 **Updating from an old launcher version?** Make sure to remove `version.json` because the modpack tool generates it automatically now. If you leave it, the modpack tool will use your version file instead, and you may encounter problems if your file is incorrect.
@@ -127,11 +129,39 @@ Put installers (NOT universal versions) into `loaders/` and the modpack into `sr
 
 ![Loaders](http://i.imgur.com/jmaINfZ.png)
 
-## Testing Locally
+## Using the Build Tools GUI
 
-If you want to test the modpack without having to upload files yet, see [[Local Modpack Testing]].
+The easiest way to test and build your modpack is the build tools program that comes with the launcher. You should find this (after compiling the launcher, which you already have done) in `build-tools/build/libs`. To use it, copy the "build-tools-X.X.X-SNAPSHOT-all.jar" file to your modpack's folder (the one with modpack.json).
 
-## Building the Modpack
+**Warning:** Java 8+ is required for the GUI.
+
+Double click the .jar to run it, and you should be shown the following interface:
+
+![Build Tools GUI](https://i.imgur.com/u4UM00x.png)
+
+### Testing
+
+To test your modpack, simply click "Run Modpack." This uses the actual launcher to run the game and will put you in offline mode.
+
+You can click "Test Launcher Options" if you want to adjust memory options for your test instance.
+
+All the files needed to run the test launcher go into a `staging/` folder within your modpack folder, which is all temporary and you can delete whenever you don't need them anymore.
+
+If you want to test the modpack as someone who is installing the modpack for the first time, close the test launcher if it's open, click "Delete Instance from Test Launcher," and run the modpack again.
+
+### Building
+
+To build the modpack for release, click "Build for Release".
+
+You'll need to choose a version for this release. Every time you push an update, you have to change this value to something else entirely so that the launcher can compare it with the currently installed version to discover the update. By default, the current date and time is filled in for you, which you are free to use.
+
+The manifest filename is for the specific modpack. You can keep this value the same for every update for the same modpack, and the field should already be pre-filled in for you based on the "name" field from modpack.json.
+
+Clicking "Build..." will create the files that you upload to your server. The generated files should appear in a `upload/` folder in the same folder as the modpack, although the tool should open a file browser at that directory when it's done to help you find it.
+
+## Building Using the Command Line
+
+If you are planning to only use the GUI, you can skip this section. Otherwise, this section details how you can build the modpack just using command line tools, which can be more easily integrated into other tools.
 
 1. From the `launcher-builder/build/libs/` folder, copy `launcher-builder-X.Y.Z-SNAPSHOT-all.jar` to your modpack's folder.
 2. Open terminal or command prompt and navigate to the directory of your modpack.
@@ -161,9 +191,9 @@ There should be a `upload/` folder now with the generated files.
 
 Upload the contents of `upload/` to your website to the same place that you uploaded `sample-files/upload/` (merging "objects" and "libraries").
 
-**Warning:** If you are using FTP to upload, remember to switch your client to "binary mode." "Auto mode" may also work too if your FTP client is somewhat intelligent. However, "ASCII/text mode" will corrupt all non-text files!
+**Warning:** If you are using FTP to upload, remember to switch your client to "binary mode."
 
-You do not need to worry about conflicts.
+If you have previously uploaded the modpack, you can skip existing files.
 
 ## Updating the Package Listing
 
