@@ -127,6 +127,10 @@ Put installers (NOT universal versions) into `loaders/` and the modpack into `sr
 
 ![Loaders](http://i.imgur.com/jmaINfZ.png)
 
+## Testing the Modpack
+
+If you want to test the modpack without having to upload files yet, see [[Local Modpack Testing]].
+
 ## Building the Modpack
 
 1. From the `launcher-builder/build/libs/` folder, copy `launcher-builder-X.Y.Z-SNAPSHOT-all.jar` to your modpack's folder.
