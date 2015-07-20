@@ -11,6 +11,7 @@ Further reading:
 
 * [[FAQ]]
 * [[Common Problems]]
+* [[Local Modpack Testing]]
 * [[Deploying Server Modpacks]]
 * [[Launcher Arguments]]
 * [[Portable Mode]]
