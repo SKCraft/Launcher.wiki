@@ -153,6 +153,8 @@ If you want to test the modpack as someone who is installing the modpack for the
 
 To build the modpack for release, click "Build for Release".
 
+![Build Modpack Dialog](http://i.imgur.com/QjWriga.png)
+
 You'll need to choose a version for this release. Every time you push an update, you have to change this value to something else entirely so that the launcher can compare it with the currently installed version to discover the update. By default, the current date and time is filled in for you, which you are free to use.
 
 The manifest filename is for the specific modpack. You can keep this value the same for every update for the same modpack, and the field should already be pre-filled in for you based on the "name" field from modpack.json.
