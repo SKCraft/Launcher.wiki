@@ -12,6 +12,6 @@ See the HOW_TO_USE.html file for more instructions.
 
 ## Uploading the Generated Files
 
-Rather than going through the main tutorial on building the modpack, you could actually just upload the contents of the `www/` folder, though you still have to setup the packaging listing file.
+Rather than going through the main tutorial on building the modpack ("Building the Modpack"), you could actually just upload the contents of the `www/` folder, though you still have to setup the packaging listing file.
 
 However, if you do this, you will not be able to control the version of the modpack. The staging tool uses the current date and time as the version.
