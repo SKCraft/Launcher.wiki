@@ -109,6 +109,10 @@ Then you'll need to actually add the modpack's files:
 
 ![Loaders](http://i.imgur.com/jmaINfZ.png)
 
+Use "Check for Potential Problems" to spot some mistakes that people sometimes make:
+
+![Potential Problems Report](http://i.imgur.com/Zh1viO1.png)
+
 ## Testing the Modpack
 
 The GUI has a function to test the modpack:
