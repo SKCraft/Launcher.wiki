@@ -14,8 +14,8 @@ Another option is to use [Dropbox](http://www.dropbox.com/) if you have a small 
 2. [Download the source code](https://github.com/SKCraft/Launcher/archive/master.zip) and extract it somewhere.
 2. Do one of the following in the extracted folder:
     * Windows users: Double click `build.bat`
-    * Linux/BSD users: Open a terminal, browse to the launcher's directory, and run `./build.sh`
-    * Mac OS X users: Open Terminal, browse to the launcher's directory, and run `./build.sh`
+    * Linux/BSD users: Open a terminal, `cd /path/to/launcher`, and run `./build.sh`
+    * Mac OS X users: Open Terminal, `cd /path/to/launcher`, and run `./build.sh`
     * Or via terminal: `./gradlew clean build`
 
 If it worked, then you should see something like:
