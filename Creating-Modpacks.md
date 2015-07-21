@@ -1,4 +1,4 @@
-Before we go create a modpack from scratch, let's examine the same ones and see how they are structured.
+Before we go create a modpack from scratch, let's see the example modpacks first.
 
 ## Starting with the Examples
 
@@ -13,28 +13,17 @@ Inside `sample-files`, you will find two example modpacks:
 
 In the folder for each modpack, you will find:
 
-* `modpack.json` has basic information about the modpack:
-	* "name" is the **folder** name for the modpack on the client, so it should **not** contain any funky symbols
-	* "title" can be anything, however, and it is the name of the modpack shown in the client
-	* "gameVersion" is a valid Minecraft version
-	* "launch" -> "flags" is a list of Java flags that will be added by the client
-	* "userFiles" -> "include" specifies the files that will never be overwritten on update
+* `modpack.json` has basic information about the modpack. You can edit this file in a text editor.
 * `loaders/` contains various **installers** (NOT -universal versions) of mod loaders, like Forge, LiteLoader, etc. This folder is blank if you have a vanilla modpack.
 * `src/` is what will go on the user's computer for the modpack.
-
-**Updating from an old launcher version?** Make sure to remove `version.json` because the modpack tool generates it automatically now. If you leave it, the modpack tool will use your version file instead, and you may encounter problems if your file is incorrect.
 
 ### Client and Server Files
 
 Because the launcher handles both server and client modpacks, there needs to be a way for you to tell the launcher which ones are server-only and which ones are client-only.
 
-Within `src/`, you will find "_CLIENT" and "_SERVER" folders. These can go **anywhere** and they "disappear" from the final directories. If you put a file in *_CLIENT*, then the file will only appear on the client; likewise for *_SERVER*.
+Within `src/`, you will find "_CLIENT" and "_SERVER" folders. A file that's under a _CLIENT folder will only appear in the client modpack, and similarly for _SERVER. You can put these folders anywhere at any depth, and they also don't actually appear in the final modpack. For example, if you put minimod.jar into `src/mods/_CLIENT/minimod.jar`, the client would actually have it at `src/mods/minimod.jar` (the _CLIENT folder disappears).
 
 In the sample project, you will find a _CLIENT and _SERVER used throughout.
-
-It is possible to place a _CLIENT folder into a _SERVER folder (or vice versa) but this would be pointless and make the file disappear entirely.
-
-If you only plan to make a client modpack, then you don't have to use these folders.
 
 ![_CLIENT and _SERVER Example](http://i.imgur.com/NCuKaGg.png)
 
@@ -60,7 +49,6 @@ Inside those files, you will find something like:
     "selected": true
   }
 }
-
 ```
 
 * "name" is the name of the "feature"
@@ -81,7 +69,7 @@ As you see, you can simply use the prefix of the file that you want to make opti
 
 **Note:** If you want to make optional features that cover several files (in different places), read [[Optional Features]]. However, you can't have one feature depend on a second feature at the moment.
 
-## Download from a Custom  URL
+## Download from a Custom URL
 
 If you have some mod that you want to have the launcher download from a custom URL (other than your website), you can create a ".url.txt" file alongside the .jar, as illustrated below.
 
@@ -97,51 +85,36 @@ You may want to do this if the mod author asks you to redirect downloads to his 
 
 ## Creating a Modpack
 
-Create your own folder and create:
+The easiest way to start a new modpack is use the modpack tools GUI.
 
-* `modpack.json` (copy it from below and change it)
-* `loaders/` folder
-* `src/` folder
+![Modpack Tools GUI](http://i.imgur.com/7UAn1ip.png)
 
-```json
-{
-  "name": "Light Modpack",
-  "title": "Light Modpack",
-  "gameVersion": "1.8",
-  "launch": {
-    "flags": [
-      "-Dfml.ignoreInvalidMinecraftCertificates=true"
-    ]
-  },
-  "userFiles": {
-    "include": [
-      "options.txt",
-      "optionsshaders.txt",
-      "mods/VoxelMods/*"
-    ]
-  }
-}
-```
+1. Copy the `build-tools-X.X.X-SNAPSHOT-all.jar` file from the launcher's `build-tools/build/libs` folder to a folder where you plan to store your modpack's files.
+2. Run the .jar by double clicking it.
+3. Click "Edit modpack.json" and fill in the values:
+    * "Name" is the name of the folder that the client will use to store the modpack's files, so it should **not** contain any funky symbols
+    * "Title" can be anything and it overrides the name field when showing the name of the modpack
+    * "Game Version" is the Minecraft version
+    * "Launch Flags" is a list of Java flags (one per line) that will be used during launch
+    * "User Files" is a list of files (one per line) that will **not** ever be overwritten when the user updates the modpack (use a asterisk (*) to match wildcards)
+    * "Optional Features" can be used to define sets of files that appear only if the user chooses to enable them (see the [[Optional Features]] page)
 
-Put installers (NOT universal versions) into `loaders/` and the modpack into `src/`.
+Then you'll need to actually add the modpack's files:
+
+* Put mod loader installers (NOT universal versions) into `loaders/` (for Forge, LiteLoader, etc.)
+* Put the modpack's files (config, mods) into `src/`.
 
 ![Custom Modpack](http://i.imgur.com/V4RsX1L.png)
 
 ![Loaders](http://i.imgur.com/jmaINfZ.png)
 
-## Using the Build Tools GUI
+## Testing the Modpack
 
-The easiest way to test and build your modpack is the build tools program that comes with the launcher. You should find this (after compiling the launcher, which you already have done) in `build-tools/build/libs`. To use it, copy the "build-tools-X.X.X-SNAPSHOT-all.jar" file to your modpack's folder (the one with modpack.json).
+The GUI has a function to test the modpack:
 
-**Warning:** Java 8+ is required for the GUI.
+![Test Tab in Build Tools](http://i.imgur.com/3kmu3HK.png)
 
-Double click the .jar to run it, and you should be shown the following interface:
-
-![Build Tools GUI](https://i.imgur.com/u4UM00x.png)
-
-### Testing
-
-To test your modpack, simply click "Run Modpack." This uses the actual launcher to run the game and will put you in offline mode.
+Just click "Run Modpack" to test your modpack.
 
 You can click "Test Launcher Options" if you want to adjust memory options for your test instance.
 
@@ -149,19 +122,19 @@ All the files needed to run the test launcher go into a `staging/` folder within
 
 If you want to test the modpack as someone who is installing the modpack for the first time, close the test launcher if it's open, click "Delete Instance from Test Launcher," and run the modpack again.
 
-### Building
+## Publishing the Client Modpack
 
-To build the modpack for release, click "Build for Release".
+To build the modpack for release, use the "Relaese" tab:
 
-![Build Modpack Dialog](http://i.imgur.com/QjWriga.png)
+![Release Tab in Build Tools](http://i.imgur.com/WBu7uBE.png)
 
 You'll need to choose a version for this release. Every time you push an update, you have to change this value to something else entirely so that the launcher can compare it with the currently installed version to discover the update. By default, the current date and time is filled in for you, which you are free to use.
 
 The manifest filename is for the specific modpack. You can keep this value the same for every update for the same modpack, and the field should already be pre-filled in for you based on the "name" field from modpack.json.
 
-Clicking "Build..." will create the files that you upload to your server. The generated files should appear in a `upload/` folder in the same folder as the modpack, although the tool should open a file browser at that directory when it's done to help you find it.
+Clicking "Build..." will generated the proper files.
 
-## Using the Command Line
+### Using the Command Line
 
 If you are planning to only use the GUI, you can skip this section. Otherwise, this section details how you can build the modpack just using command line tools, which can be more easily integrated into other systems.
 
@@ -191,20 +164,19 @@ There should be a `upload/` folder now with the generated files.
 
 ## Uploading the Files
 
-Upload the contents of `upload/` to your website to the same place that you uploaded `sample-files/upload/` (merging "objects" and "libraries").
+After you're done, upload the contents of `upload/` (or wherever you choose to output it to) to your web server, just like how you uploaded the sample files. If there's already an objects or libraries folder, just merge it with the new files.
 
-**Warning:** If you are using FTP to upload, remember to switch your client to "binary mode."
+If you are using FTP to upload, remember to switch your client to "binary mode."
 
-If you have previously uploaded the modpack, you can skip existing files.
+If you have previously uploaded the modpack, you can skip re-uploading existing files.
 
 ## Updating the Package Listing
 
-The package listing file links to the modpacks available.
+The last file you need to make this work is the `packages.json` file. It's a list of the modpacks that the user can download, so you need to update this so the launcher knows about your new modpack.
 
-* If you are using the PHP version (`packages.php`), then you don't have to do anything. Skip this section.
-* If you are using the .json version (`packages.json`), you manually have to update it.
+If you're using `packages.php` instead (the PHP version), you can actually skip this section because the PHP file updates itself automatically.
 
-To update it, add you modpack to the list, possibly removing the others:
+`packages.json` looks something like this:
 
 ```json
 {
@@ -221,7 +193,33 @@ To update it, add you modpack to the list, possibly removing the others:
 }
 ```
 
-## Testing
+If you need more than one modpack, then it looks like this:
+
+```json
+{
+    "minimumVersion": 1,
+    "packages": [
+        {
+            "name": "Your Modpack",
+            "title": "Light Modpack",
+            "version": "pick_a_version",
+            "location": "your_modpack.json",
+            "priority": 1
+        },
+        {
+            "name": "Other Modpack",
+            "title": "Other Modpack",
+            "version": "pick_a_version",
+            "location": "other_modpack.json",
+            "priority": 1
+        }
+    ]
+}
+```
+
+Be careful about commas: you need one between entries, but you can't have a hanging one on the last entry.
+
+## Testing Properly
 
 Run the launcher (the `-all.jar` in `launcher/build/libs`) and see if your newly created modpack works.
 
