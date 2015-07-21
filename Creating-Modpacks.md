@@ -125,7 +125,7 @@ If you want to test the modpack as someone who is installing the modpack for the
 
 ## Publishing the Client Modpack
 
-To build the modpack for release, use the "Relaese" tab:
+To build the modpack for release, use the "Release" tab:
 
 ![Release Tab in Build Tools](http://i.imgur.com/WBu7uBE.png)
 
