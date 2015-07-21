@@ -91,6 +91,7 @@ The easiest way to start a new modpack is use the modpack tools GUI.
 
 1. Copy the `build-tools-X.X.X-SNAPSHOT-all.jar` file from the launcher's `build-tools/build/libs` folder to a folder where you plan to store your modpack's files.
 2. Run the .jar by double clicking it.
+3. Since you're starting a new modpack, the GUI asks you for the project folder, but you can just click "Open" to use the current folder.
 3. Click "Edit modpack.json" and fill in the values:
     * "Name" is the name of the folder that the client will use to store the modpack's files, so it should **not** contain any funky symbols
     * "Title" can be anything and it overrides the name field when showing the name of the modpack
