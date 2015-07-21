@@ -129,15 +129,19 @@ To build the modpack for release, use the "Release" tab:
 
 ![Release Tab in Build Tools](http://i.imgur.com/WBu7uBE.png)
 
+You'll get prompted with the following dialog:
+
+![Build Dialog](http://i.imgur.com/iGBocg7.png)
+
 You'll need to choose a version for this release. Every time you push an update, you have to change this value to something else entirely so that the launcher can compare it with the currently installed version to discover the update. By default, the current date and time is filled in for you, which you are free to use.
 
 The manifest filename is for the specific modpack. You can keep this value the same for every update for the same modpack, and the field should already be pre-filled in for you based on the "name" field from modpack.json.
 
-Clicking "Build..." will generated the proper files.
+Clicking "Build..." will generate the proper files.
 
 ### Using the Command Line
 
-If you are planning to only use the GUI, you can skip this section. Otherwise, this section details how you can build the modpack just using command line tools, which can be more easily integrated into other systems.
+If you are planning to only use the GUI, you can skip this section; otherwise, this section details how you can build the modpack just using command line tools, which can be more easily integrated with other systems.
 
 1. From the `launcher-builder/build/libs/` folder, copy `launcher-builder-X.Y.Z-SNAPSHOT-all.jar` to your modpack's folder.
 2. Open terminal or command prompt and navigate to the directory of your modpack.
