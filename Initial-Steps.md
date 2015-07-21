@@ -1,42 +1,36 @@
-## What You Need to Know
+You don't need to know Java to follow these instructions.
 
-These guides are written with the expectation that you have basic knowledge of using your computer but with **no** experience with Java or running command prompt.
-
-Hopefully you also know whether your computer is Windows, Linux/BSD, or Mac OS X.
-
-If you feel that any section is too hard to understand, please see [[Getting Help]].
+If you ever need help during one of these steps, see [[Getting Help]].
 
 ## Requirements
 
-You need to [download and install the JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (Java Development Kit) on your computer.
+The launcher is supposed to download modpacks from a website, so you need some sort of website where you can host files. It only needs to serve static files, so you don't need fancy scripting support, though having PHP is a plus.
 
-In addition, you need a website to host the modpack's files. Scripting support (PHP, Ruby, etc.) is optional, though PHP support is a plus.
-
-If you have no website, [Dropbox](http://www.dropbox.com/) will work for small groups of friends or family, but you must (1) use the "Public" folder and (2) use the URL that starts with `https://dl.dropboxusercontent.com/u/00000/` (where 00000 is your user ID, which you must obtain somehow). The "Share Folder" feature will not work because it generates unique and unpredictable URLs for every file.
-
-It is also recommended that you edit any files mentioned with a proper code editor. Windows users can use [Notepad++](http://notepad-plus-plus.org/), which is free and easy to use.
+Another option is to use [Dropbox](http://www.dropbox.com/) if you have a small group of players, but you must (1) use the "Public" folder and (2) use the URL that starts with `https://dl.dropboxusercontent.com/u/00000/` (where 00000 is your user ID, which you must obtain somehow). The "Share Folder" feature will not work because it generates unique and unpredictable URLs for every file.
 
 ## Compiling the Launcher
 
-1. Download the source code by [downloading a ZIP](https://github.com/SKCraft/Launcher/archive/master.zip) (easy) or [cloning the repository with Git](https://github.com/SKCraft/Launcher) (best for developers).
-2. Open terminal or command prompt and navigate to the directory containing the source code.
-	* Windows: Hold down your SHIFT key, right click the folder that contains "build.gradle", and click "Open command window here".
-3. From the list below, run the appropriate command:
-	* Windows: ``gradlew clean build``
-	* Linux/BSD/Mac OSX: ``./gradlew clean build``
+1. Download and install the [Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+2. [Download the source code](https://github.com/SKCraft/Launcher/archive/master.zip) and extract it somewhere.
+2. Do one of the following in the extracted folder:
+    * Windows users: Double click `build.bat`
+    * Linux/BSD users: Open a terminal, browse to the launcher's directory, and run `./build.sh`
+    * Mac OS X users: Open Terminal, browse to the launcher's directory, and run `./build.sh`
+    * Or via terminal: `./gradlew clean build`
+
+If it worked, then you should see something like:
 
 ![Compilation in Progress](http://i.imgur.com/BiWzpS2.png)
 
-If all goes well, you will find several .jars that will have been just made.
+After compilation, you will find several .jars that were just created:
 
-* In `launcher/build/libs/` will be the launcher itself. Try double clicking the file ending in "-all.jar" and the launcher should open.
-* In `launcher-fancy/build/libs/` will be a fancier version of the launcher.
-* In `launcher-builder/build/libs/` will be a tool you will use to generate modpacks. 
+* In `launcher/build/libs/` will be the launcher itself. Double clicking the file ending in "-all.jar" will open the launcher.
+* In `launcher-fancy/build/libs/` will be a fancier version of the launcher. Double clicking the file ending in "-all.jar" will open the launcher.
 * In `launcher-bootstrap/build/libs/` will be the program you actually give to players to download. For now, ignore this project.
+* In `build-tools/build/libs/` has GUI tools for creating modpacks. This will be explained shortly.
+* In `launcher-builder/build/libs/` has command-line tools for creating modpacks. This too will be explained shortly. 
 
-Keep terminal or command prompt open for now.
-
-**Unable to compile the launcher?** See [[Getting Help]].
+Whenever you make changes to the source code or configuration, you will  have to recompile the launcher. To do that, just repeat the instructions in this section.
 
 ## Upload to Site
 
@@ -57,11 +51,7 @@ Try visiting the following URLs, where `http://example.com` is your site instead
 
 ![News Page Example](http://i.imgur.com/13XsSOI.png)
 
-Do the pages load (or ask you to download)? If good, continue on.
-
-**Do you have PHP on the server?** Try `http://example.com/packages.php` to see if it works. How do you tell? It should **not** ask you to download a file, nor should it show `<?php` in your browser. You strictly don't need PHP — it just means one less file to edit later.
-
-**Unable to make the sample files load on your website?** See [[Getting Help]].
+If you have PHP installed, try `http://example.com/packages.php` to see if it works (you'll see the same thing as packages.json). If it does, you can use packages.php whenever the tutorial tells you to use packages.json.
 
 ## Customizing the Launcher
 
@@ -71,7 +61,7 @@ Browse to the folder `launcher/src/main/resources/com/skcraft/launcher` and insi
 
 You will want to replace the images at some point, but for now, open up `launcher.properties` in your favorite text editor. For Windows users, we recommend [Notepad++](http://notepad-plus-plus.org/).
 
-Change "newsUrl," "packageListUrl", and "selfUpdateUrl" to reflect the URL to the files that you uploaded earlier, as illustrated below:
+Change "newsUrl," "packageListUrl", and "selfUpdateUrl" to reflect the URLs that you just tested:
 
 ```
 newsUrl=http://example.com/news.html
@@ -79,13 +69,11 @@ packageListUrl=http://example.com/packages.json
 selfUpdateUrl=http://example.com/latest.json
 ```
 
-**Do you have PHP on the server?** If you do, use "packages.php" instead of "packages.json."
-
-**Can't find the files?** See [[Getting Help]].
+Remember that if you have PHP support, use "packages.php" instead of "packages.json."
 
 ## Testing the Changes
 
-Recompile the launcher in your command prompt/terminal (by running `gradlew clean build`).
+Recompile the launcher using the steps you performed previously.
 
 After it's done, go to the folder `launcher/build/libs/` and start the launcher by double clicking the `-all.jar` file.
 
@@ -93,15 +81,9 @@ After it's done, go to the folder `launcher/build/libs/` and start the launcher 
 
 If everything worked correctly, you should see "Light Modpack" and "Monster Modpack" in the launcher on the left. Double click one of the modpacks, enter your Minecraft account, and see if the game loads. 
 
-**Get a 'you don't own Minecraft' message?** A few people have gotten this, but it's usually because of an incorrect login email address or password. If you are 100% sure that you have the right login, [report a bug](https://github.com/SKCraft/Launcher/issues).
-
 ![Launcher](http://i.imgur.com/hwWenPu.png)
 
-If you view the `launcher/build/libs/` folder now, you will find a bunch of launcher files (`accounts.dat`, `config.json`, etc.). This is because the launcher, without a separate "bootstrapper," uses the current folder to store data. Later on, we will set up the bootstrap program to fix this (unless you like it like it is).
-
-![Extra Files](http://i.imgur.com/xIddb4R.png)
-
-**Doesn't work?** See [[Getting Help]].
+This launcher version is "portable," so it stores its data files in the current folder. If you look into the `launcher/build/libs/` folder, you will find a bunch of launcher files (`accounts.dat`, `config.json`, etc.). Later on, there will be instructions on setting up a "bootstrapper" so that the launcher isn't in portable mode (unless you prefer it that way).
 
 ## Next Steps
 
