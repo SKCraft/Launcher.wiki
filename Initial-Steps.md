@@ -26,15 +26,15 @@ After compilation, you will find several .jars that were just created:
 
 * In `launcher/build/libs/` will be the launcher itself. Double clicking the file ending in "-all.jar" will open the launcher.
 * In `launcher-fancy/build/libs/` will be a fancier version of the launcher. Double clicking the file ending in "-all.jar" will open the launcher.
-* In `launcher-bootstrap/build/libs/` will be the program you actually give to players to download. For now, ignore this project.
+* In `launcher-bootstrap/build/libs/` will be a "bootstrapper" program that handles self-updating and choosing the directory to store the launcher's data files. This will be covered later.
 * In `build-tools/build/libs/` has GUI tools for creating modpacks. This will be explained shortly.
 * In `launcher-builder/build/libs/` has command-line tools for creating modpacks. This too will be explained shortly. 
 
-Whenever you make changes to the source code or configuration, you will  have to recompile the launcher. To do that, just repeat the instructions in this section.
+Whenever you make changes to the source code or configuration, you will have to recompile the launcher. To do that, just repeat the instructions in this section.
 
 ## Upload to Site
 
-Now that you've successfully compiled the launcher, before we make any modpacks, let's start with some sample files.
+Now that you've successfully compiled the launcher, before we make any modpacks, let's start with some sample files. This way, we can see if your website hosting actually works and that you are able to edit the files correctly.
 
 Find the `sample-files/upload/` folder and upload its contents to your website.
 
