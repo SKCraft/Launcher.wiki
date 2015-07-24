@@ -12,7 +12,7 @@ Choose "New Workspace" and pick a new, empty folder to start making modpacks.
 
 You should be greeted with:
 
-![Pack Manager](http://i.imgur.com/izXZhm9.png)
+![Pack Manager](http://i.imgur.com/4VwhTvy.png)
 
 ## Create a New Modpack
 
