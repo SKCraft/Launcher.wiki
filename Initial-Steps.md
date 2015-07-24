@@ -70,11 +70,13 @@ Open up the `launcher/src/main/resources/com/skcraft/launcher` folder. We'll be 
 
 1. Open up `launcher.properties` in your favorite text editor. For Windows users, we recommend [Notepad++](http://notepad-plus-plus.org/).
 2. Change `newsUrl`, `packageListUrl`, and `selfUpdateUrl` to the URLs that you just tested:
+
 	```
 	newsUrl=http://example.com/news.html
 	packageListUrl=http://example.com/packages.json
 	selfUpdateUrl=http://example.com/latest.json
 	```
+
 	If you have PHP support, use "packages.php" instead of "packages.json."
 3. Change the images (you can also do it later).
 
