@@ -30,13 +30,13 @@ If it worked, then you should see something like:
 
 ### Where do the .jars go?
 
-You will find several .jars that were just created:
+You will find several .jars that were just created in the following folders:
 
-* In `creator-tools/build/libs/` has a full-blown GUI for making mod packs.
-* In `launcher/build/libs/` has the launcher.
-* In `launcher-fancy/build/libs/` has the black version of the launcher.
-* In `launcher-bootstrap/build/libs/` has the wrapper program that auto-updates.
-* In `launcher-builder/build/libs/` has command-line tools for creating modpacks.
+* `creator-tools/build/libs/` has a full-blown GUI for making mod packs.
+* `launcher/build/libs/` has the launcher.
+* `launcher-fancy/build/libs/` has the black version of the launcher.
+* `launcher-bootstrap/build/libs/` has the wrapper program that auto-updates.
+* `launcher-builder/build/libs/` has command-line tools for creating modpacks.
 
 In all these folders will be two .jar files: **always use the one ending in -all.jar**!
 
