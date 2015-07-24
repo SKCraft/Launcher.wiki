@@ -25,7 +25,7 @@ You should be greeted with:
 
 * **Launch:** Lets you add additional Java flags, one per line.
 * **User Files:** List files that you don't want the launcher to replace if they already exist on the client (note: when a modpack is first installed, no files exist, so you can use this to "pre-load" settings or minimap waypoints).
-* **Optional Features:** This tab lets you configure sets of files that can be turned on or off by the user. This is further explained in [[Optional Files]].
+* **Optional Features:** This tab lets you configure sets of files that can be turned on or off by the user. This is further explained in [[Optional Features]].
 
 ## Adding Mods
 
