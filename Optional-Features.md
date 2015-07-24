@@ -6,7 +6,9 @@ There are two ways to make files optional:
 
 ## Via the "Edit Config" Dialog
 
-1. Use "Edit modpack.json under the "Edit" menu.
+You can use the Modpack Creator to adjust optional features.
+
+1. Use "Edit modpack.json" option under the "Edit" menu.
 2. Go to the "Optional Features" tab.
 3. Add features using the "New" button.
 
