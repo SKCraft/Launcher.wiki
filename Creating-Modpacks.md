@@ -101,7 +101,7 @@ To use the GUI, click "Build" and you should see:
 ![Build Dialog](http://i.imgur.com/H2RQZpb.png)
 
 * **Version:** Every time you make a new release, change the version to anything that you've never used before. It can be a number or it can be text.
-* **Manifest filename:** You can use the same manifest filename for every version for your pack, or you can use a different one every time. It does not matter, although the latter lets you go through old versions more easily.
+* **Manifest Filename:** You can use the same manifest filename for every version for your pack, or you can use a different one every time. It does not matter, although the latter lets you go through old versions more easily.
 * **Output Directory:** If this is your first time doing this, you should **not** change this.
 
 Everything will go into the `_upload` folder that's in your workspace folder. You can re-open this folder at any time conveniently from the "Build" menu.
