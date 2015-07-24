@@ -17,8 +17,8 @@ The feature configuration dialog will look like:
 ![Feature Configuration](http://i.imgur.com/Kusclp1.png)
 
 * **Feature Name:** This will appear for the user as the feature name. You can put any valid character here.
-* **Recommendation:** Optionallu pick a tag that gets displayed next to the feature (either "starred" or "avoid").
-* **Selected by Default:** Sets whether the feature is enabled by default the first time it appaers.
+* **Recommendation:** Optionally pick a tag that gets displayed next to the feature (either "starred" or "avoid").
+* **Selected by Default:** Sets whether the feature is enabled by default the first time it appears.
 * **Description:** The user can read the description to consider whether he or she wants to use it.
 * **Include Patterns:** A list of paths (wildcard accepted) that will be included as part of this feature.
 * **Exclude Patterns:** Undoes anything that was included using "Include Patterns."
