@@ -134,11 +134,6 @@ A package listing file lists all the modpacks that the user can download.
 
 Upload the contents of the `_upload` folder to your website (or Dropbox), replacing the sample files that you previously uploaded.
 
-You should see:
-
-* A .json file for each modpack
-* A packages.php or packages.json file
-
 If you are using FTP to upload, remember to switch your client to "binary mode."
 
 Skip re-uploading files that already exist.
