@@ -92,9 +92,9 @@ When you test your modpack, it does not affect your modpack source files. Any ne
 
 ## Build
 
-After you're satisfied with your modpack, you will have to run your modpack through the build tool so it can generate the files you will actually upload to your website or copy to Dropbox.
+After you're satisfied with your modpack, you will have to run your modpack through the build tool so it can generate the files that you upload to your website.
 
-Note that you can build your modpacks via [[Command Line Tools]] too, which is the preferred way for "more professional" setups.
+(You can also build your modpacks via [[Command Line Tools]], which is the preferred way for "more professional" setups.)
 
 To use the GUI, click "Build" and you should see:
 
