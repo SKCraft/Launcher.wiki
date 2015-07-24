@@ -1,4 +1,4 @@
-You don't need to know Java to follow these instructions.
+You **don't** need to know Java to follow these instructions.
 
 If you ever need help during one of these steps, see [[Getting Help]].
 
