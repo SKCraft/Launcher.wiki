@@ -1,67 +1,64 @@
 Start the creator tools by running the *-all.jar* file in `creator-tools/build/libs/`. You need Java 8+ at least to use the creator tools (unlike the launcher).
 
-If it launched correctly, you should see:
-
-![Welcome Dialog](http://i.imgur.com/Xuhmd26.png)
-
-The right side will list recent workspaces, but you should start with an empty list.
-
 ## Create a Workspace
 
-Choose "New Workspace" and pick a new, empty folder to start making modpacks.
+Click "New Workspace" in the starting screen.
+    
+![Welcome Dialog](http://i.imgur.com/Xuhmd26.png)
 
-You should be greeted with:
+Let's start creating modpacks!
 
 ![Pack Manager](http://i.imgur.com/4VwhTvy.png)
 
 ## Create a New Modpack
 
 1. Click "New Pack"
-2. Enter a name for your modpack. The name needs to be a valid folder name, so avoid special characters like slashes and such.
-3. Enter an optional title, which overrides the name field when displaying the modpack's name.
+2. Enter a *folder* name for your modpack in "Name".
+3. Enter an optional title that shows instead of the folder name.
 4. Enter a Minecraft version such as `1.7.10` or `1.8.1`.
 
 ### Explanation of Tabs
 
-* **Launch:** Lets you add additional Java flags, one per line.
-* **User Files:** List files that you don't want the launcher to replace if they already exist on the client (note: when a modpack is first installed, no files exist, so you can use this to "pre-load" settings or minimap waypoints).
-* **Optional Features:** This tab lets you configure sets of files that can be turned on or off by the user. This is further explained in [[Optional Features]].
+* **Launch:** Add additional launch-time Java flags, one per line.
+* **User Files:** List files that the launcher will not replace if they already exist on the client.
+* **Optional Features:** Configure sets of files that can be turned on or off by the user. This is further explained in [[Optional Features]].
 
 ## Adding Mods
 
-Select your new modpack and then click "Open" to reveal the folder for your modpack.
+Modpacks are structured like Minecraft's folder, so you have a config folder, a mods folder, a resourcepacks folder, and so on.
 
-1. Put Forge and LiteLoader **installers** (NOT universal .jars) into the `loaders/` folder.
-2. Everything else, like configuration and mods go into the `src/` folder. It's structured like Minecraft's folder:
-	* Mods go into `src/mods`
-	* Config files go into `src/config`
-	* Basically anything you put into `src/` will end up on the client or server
-
-![Loaders](http://i.imgur.com/jmaINfZ.png)
+1. Click "Open" to reveal the folder for your modpack.
+2. Put Forge and LiteLoader **installers** (NOT universal .jars) into the `loaders/` folder.
+3. Anything you want downloaded to the client, like configuration and mods, goes into the `src/` folder.
 
 If you ever need examples, check the `sample-files` folder from the launcher download to see example (but fake) modpacks.
 
-### Client and Server Files
+Here's an example of loaders:
 
-The launcher handles both server and client modpacks, so you need to mark files as client-only and server-only when appropriate. (If you don't plan to use the server deployment features, then you don't have to bother with this.)
+![Loaders](http://i.imgur.com/jmaINfZ.png)
 
-Whenever you want to make a mod or file client-only, make a new `_CLIENT` folder in the same folder and move the file into `_CLIENT`. The `_CLIENT` folder will **not** exist in the final output.
+### Marking Files Client or Server-Only
 
-Same for server-only files, except use `_SERVER`.
+Whenever you want to make a mod or file client-only:
 
-In the sample project, you will find a _CLIENT and _SERVER used throughout.
+1. Make a new `_CLIENT` folder in the same folder.
+2. Move the desired folders or files into `_CLIENT`.
+
+The `_CLIENT` folder will **not** exist in the final output. For server files, use "_SERVER". Check the `sample-files` folder from the launcher download to see examples.
 
 ![_CLIENT and _SERVER Example](http://i.imgur.com/NCuKaGg.png)
 
 ### Download from a Custom URL
 
-If you have some mod that you want to have the launcher download from a custom URL (other than your website), you can create a ".url.txt" file alongside the .jar, as illustrated below.
+You can have select mods be downloaded from a URL other than your website where you will host the modpack.
 
-![Custom URL](http://i.imgur.com/Jif53Nc.png)
+1. Create a ".url.txt" file alongside the .jar, as illustrated below.
 
-In the file, you'd put the URL:
+	![Custom URL](http://i.imgur.com/Jif53Nc.png)
 
-![URL](http://i.imgur.com/o9x2aV2.png)
+2. In the file, put the URL:
+
+	![URL](http://i.imgur.com/o9x2aV2.png)
 
 You may want to do this if the mod author asks you to redirect downloads to his or her own site, as it may record statistics.
 
