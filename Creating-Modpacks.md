@@ -1,4 +1,10 @@
-Start the creator tools by running the *-all.jar* file in `creator-tools/build/libs/`. You need Java 8+ at least to use the creator tools (unlike the launcher).
+Get the latest Modpack Creator tools: https://github.com/SKCraft/Launcher/releases
+
+Downloads come in three forms:
+
+* A Windows installer (ModpackCreator**Setup**-XX.exe)
+* A standalone Windows version (ModpackCreator-XX.exe)
+* A .jar for Linux and Mac OS X (modpack-creator-XX.jar)
 
 ## Create a Workspace
 
@@ -105,32 +111,37 @@ Everything will go into the `_upload` folder that's in your workspace folder. Yo
 
 ## Generate a Package Listing
 
-When the launcher first starts, it accesses a "package listing" file (remember when you were setting URLs in launcher.properties?) that tells the launcher what modpacks are available.
+A package listing file lists all the modpacks that the user can download.
 
-You can generate this file from within the program very easily.
+1. Under "Build", choose "Generate packages.json"
 
-Under "Build", choose "Generate packages.json" and you should see:
+	![Generate Package Listing](http://i.imgur.com/sQePIZf.png)
 
-![Generate Package Listing](http://i.imgur.com/sQePIZf.png)
+2. Choose the listing type:
 
-Choose the modpacks that you want to show up. The options that are available are based on:
+	* If you have PHP support, choose the packages.php version.
+	* If you don't, pick the static version.
+	* The PHP version lets you set "game keys" on specific modpacks, requiring that users know the secret code (put into the launcher's options) to see certain modpacks.
 
-* The .json files found in the `_upload` folder (these appear **after** you use "Build" on a modpack, so make sure you build first)
-* Modpacks that you previously selected, even if their .json file in `_upload` has been deleted
+3. Choose the modpacks that you want to show up. The options that are available are based on:
 
-It is important to note the "Package Listing Type". If you have PHP support, you can choose the PHP option which lets you set "game keys" on certain modpacks. The user has to enter these secret codes in their launcher (in the options) for the modpack to show up. Each modpack can have several secret keys assigned to them, of which only one is needed.
+	* The .json files found in the `_upload` folder (these appear **after** you use "Build" on a modpack, so make sure you build first)
+	* Modpacks that you previously selected, even if their .json file in `_upload` has been deleted
 
-Using the static option will warn you that game keys won't work and any modpacks you set a secret key requirement on simply won't appear.
-
-After you click "Generate," the correct "packages.XXXXX" file will appear in `_upload`.
+4. Click "Generate"
 
 ## Upload Everything
 
 Upload the contents of the `_upload` folder to your website (or Dropbox), replacing the sample files that you previously uploaded.
 
+You should see:
+
+* A .json file for each modpack
+* A packages.php or packages.json file
+
 If you are using FTP to upload, remember to switch your client to "binary mode."
 
-You can skip re-uploading files that already exist.
+Skip re-uploading files that already exist.
 
 ## Test in the Launcher
 
