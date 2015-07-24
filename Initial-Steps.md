@@ -4,14 +4,20 @@ If you ever need help during one of these steps, see [[Getting Help]].
 
 ## Requirements
 
-The launcher is supposed to download modpacks from a website, so you need some sort of website where you can host files. It only needs to serve static files, so you don't need fancy scripting support, though having PHP is a plus.
+You will need:
 
-Another option is to use [Dropbox](http://www.dropbox.com/) if you have a small group of players, but you must (1) use the "Public" folder and (2) use the URL that starts with `https://dl.dropboxusercontent.com/u/00000/` (where 00000 is your user ID, which you must obtain somehow). The "Share Folder" feature will not work because it generates unique and unpredictable URLs for every file.
+* The ability to install things like Java on your computer
+* A website to host files **OR** [Dropbox](https://www.dropbox.com)
+
+If you are using Dropbox, find your special public URL. It looks like `https://dl.dropboxusercontent.com/u/00000/`, where 00000 is your user ID, and it's linked to your "Public" folder. Only this URL works!
 
 ## Compiling the Launcher
 
-1. Download and install the [Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-2. [Download the source code](https://github.com/SKCraft/Launcher/archive/master.zip) and extract it somewhere.
+Follow the easy steps below to turn the source code into programs!
+
+1. Install the [Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (version 8 or newer required!).
+2. Download [the source code](https://github.com/SKCraft/Launcher/archive/master.zip).
+3. Extract it somewhere.
 2. Do one of the following in the extracted folder:
     * Windows users: Double click `build.bat`
     * Linux/BSD users: Open a terminal, `cd /path/to/launcher`, and run `./build.sh`
@@ -22,44 +28,53 @@ If it worked, then you should see something like:
 
 ![Compilation in Progress](http://i.imgur.com/BiWzpS2.png)
 
-After compilation, you will find several .jars that were just created:
+### Where do the .jars go?
 
-* In `launcher/build/libs/` will be the launcher itself. Double clicking the file ending in "-all.jar" will open the launcher.
-* In `launcher-fancy/build/libs/` will be a fancier version of the launcher. Double clicking the file ending in "-all.jar" will open the launcher.
-* In `launcher-bootstrap/build/libs/` will be a "bootstrapper" program that handles self-updating and choosing the directory to store the launcher's data files. This will be covered later.
-* In `build-tools/build/libs/` has GUI tools for creating modpacks. This will be explained shortly.
-* In `launcher-builder/build/libs/` has command-line tools for creating modpacks. This too will be explained shortly. 
+You will find several .jars that were just created:
 
-Whenever you make changes to the source code or configuration, you will have to recompile the launcher. To do that, just repeat the instructions in this section.
+* In `creator-tools/build/libs/` has a full-blown GUI for making mod packs.
+* In `launcher/build/libs/` has the launcher.
+* In `launcher-fancy/build/libs/` has the black version of the launcher.
+* In `launcher-bootstrap/build/libs/` has the wrapper program that auto-updates.
+* In `launcher-builder/build/libs/` has command-line tools for creating modpacks.
 
-## Upload to Site
+In all these folders will be two .jar files: **always use the one ending in -all.jar**!
 
-Now that you've successfully compiled the launcher, before we make any modpacks, let's start with some sample files. This way, we can see if your website hosting actually works and that you are able to edit the files correctly.
+Now, if you want to run the launcher, double click the -all.jar in launcher/build/libs. Try the fancy black one too. Also try the "creator-tools" one (NOTE: the creator tools require Java 8+).
 
-Find the `sample-files/upload/` folder and upload its contents to your website.
+## Upload Sample Files
 
-* If you are using FTP to upload, make sure to upload in "binary mode."
-* If you are using Dropbox, upload somewhere to your Public folder (it can be in a subfolder).
+We recommend uploading the sample (but fake) modpacks to your web server or Dropbox so we can see if your setup works. 
 
-Try visiting the following URLs, where `http://example.com` is your site instead:
-
-* `http://example.com/news.html`
-* `http://example.com/packages.json`
-* `http://example.com/latest.json`
+1. Find the `sample-files/upload/` folder and upload its contents to your website.
+	* If you are using FTP to upload, make sure to upload in "binary mode."
+	* If you are using Dropbox, put it into your Public folder.
+2. Try visiting the following URLs, where `http://example.com` is your site instead:
+	* `http://example.com/news.html`
+	* `http://example.com/packages.json`
+	* `http://example.com/latest.json`
 
 (If you are using Dropbox, remember that the links must start with `https://dl.dropboxusercontent.com/u/00000/` where 00000 is your user ID.)
 
+### Check If Everything works
+
+The pages SHOULD load. The news.html page should also look like this:
+
 ![News Page Example](http://i.imgur.com/13XsSOI.png)
 
-If you have PHP installed, try `http://example.com/packages.php` to see if it works (you'll see the same thing as packages.json). If it does, you can use packages.php whenever the tutorial tells you to use packages.json.
+If you have PHP installed (or think that you do), visit `http://example.com/packages.php` and make sure it looks the same as packages.json. If it doesn't, then you probably don't have PHP.
 
 ## Customizing the Launcher
 
-Browse to the folder `launcher/src/main/resources/com/skcraft/launcher` and inside, you will find `launcher.properties`, several images, and some other files.
+One folder contains all the files you need to edit to make the launcher "yours." That folder is:
+
+* `launcher/src/main/resources/com/skcraft/launcher`
+
+Go to that folder.
 
 ![Customization Files](http://i.imgur.com/adr5y4R.png)
 
-You will want to replace the images at some point, but for now, open up `launcher.properties` in your favorite text editor. For Windows users, we recommend [Notepad++](http://notepad-plus-plus.org/).
+Replace images now or later, but open up `launcher.properties` in your favorite text editor. For Windows users, we recommend [Notepad++](http://notepad-plus-plus.org/).
 
 Change "newsUrl," "packageListUrl", and "selfUpdateUrl" to reflect the URLs that you just tested:
 
@@ -69,11 +84,16 @@ packageListUrl=http://example.com/packages.json
 selfUpdateUrl=http://example.com/latest.json
 ```
 
-Remember that if you have PHP support, use "packages.php" instead of "packages.json."
+If you have PHP support, use "packages.php" instead of "packages.json."
 
 ## Testing the Changes
 
-Recompile the launcher using the steps you performed previously.
+Recompile the launcher again. If you already forgot how to:
+
+* Windows users: Double click `build.bat`
+* Linux/BSD users: Open a terminal, `cd /path/to/launcher`, and run `./build.sh`
+* Mac OS X users: Open Terminal, `cd /path/to/launcher`, and run `./build.sh`
+* Or via terminal: `./gradlew clean build`
 
 After it's done, go to the folder `launcher/build/libs/` and start the launcher by double clicking the `-all.jar` file.
 
