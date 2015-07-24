@@ -5,6 +5,7 @@ Tutorial
 1. [[Initial Steps]]
 2. [[Creating Modpacks]]
     * [[Optional Features]]
+    * [[Command Line Tools]]
 3. [[Configuring Self-Update]]
 
 Further reading:
