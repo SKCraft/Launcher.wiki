@@ -26,7 +26,7 @@ If it worked, then you should see something like:
 
 ![Compilation in Progress](http://i.imgur.com/BiWzpS2.png)
 
-### Where do the .jars go?
+### What was just created?
 
 You will find several .jars that were just created in the following folders:
 
