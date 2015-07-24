@@ -54,7 +54,7 @@ We recommend uploading the sample (but fake) modpacks to your web server or Drop
 
 (If you are using Dropbox, remember that the links must start with `https://dl.dropboxusercontent.com/u/00000/` where 00000 is your user ID.)
 
-### Check If Everything works
+### Check If Everything Works
 
 The pages SHOULD load. The news.html page should also look like this:
 
@@ -64,25 +64,19 @@ If you have PHP installed (or think that you do), visit `http://example.com/pack
 
 ## Customizing the Launcher
 
-One folder contains all the files you need to edit to make the launcher "yours." That folder is:
-
-* `launcher/src/main/resources/com/skcraft/launcher`
-
-Go to that folder.
+Open up the `launcher/src/main/resources/com/skcraft/launcher` folder. We'll be changing the files in this folder to customize the launcher.
 
 ![Customization Files](http://i.imgur.com/adr5y4R.png)
 
-Replace images now or later, but open up `launcher.properties` in your favorite text editor. For Windows users, we recommend [Notepad++](http://notepad-plus-plus.org/).
-
-Change "newsUrl," "packageListUrl", and "selfUpdateUrl" to reflect the URLs that you just tested:
-
-```
-newsUrl=http://example.com/news.html
-packageListUrl=http://example.com/packages.json
-selfUpdateUrl=http://example.com/latest.json
-```
-
-If you have PHP support, use "packages.php" instead of "packages.json."
+1. Open up `launcher.properties` in your favorite text editor. For Windows users, we recommend [Notepad++](http://notepad-plus-plus.org/).
+2. Change `newsUrl`, `packageListUrl`, and `selfUpdateUrl` to the URLs that you just tested:
+	```
+	newsUrl=http://example.com/news.html
+	packageListUrl=http://example.com/packages.json
+	selfUpdateUrl=http://example.com/latest.json
+	```
+	If you have PHP support, use "packages.php" instead of "packages.json."
+3. Change the images (you can also do it later).
 
 ## Testing the Changes
 
