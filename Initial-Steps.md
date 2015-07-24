@@ -11,9 +11,9 @@ You will need:
 
 If you are using Dropbox, find your special public URL. It looks like `https://dl.dropboxusercontent.com/u/00000/`, where 00000 is your user ID, and it's linked to your "Public" folder. Only this URL works!
 
-## Compiling the Launcher
+If you are going to share your modpack with hundreds of users, Dropbox is not the way to go.
 
-Follow the easy steps below to turn the source code into programs!
+## Compiling the Launcher
 
 1. Install the [Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (version 8 or newer required!).
 2. Download [the source code](https://github.com/SKCraft/Launcher/archive/master.zip).
