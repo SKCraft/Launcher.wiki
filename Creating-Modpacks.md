@@ -87,7 +87,7 @@ Use "Check" to spot some mistakes that people sometimes make:
 
 ## Test Run
 
-Use the "Test" button to play your modpack.
+Use the "Test" button to play your modpack. You may be asked to enter your Minecraft account to verify that you own the game.
 
 You can adjust the test launcher's options under the "Test" menu.
 
