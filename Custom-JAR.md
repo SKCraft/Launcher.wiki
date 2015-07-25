@@ -2,9 +2,9 @@ By default, the launcher will download and launch the appropriate .jar for the s
 
 This allows you to compile in your own .jar mods.
 
-## Getting .jars
+## Creating the .jar
 
-You can normally get unmodified game .jars for Minecraft from the `versions/` folder from your Minecraft folder (you can also get it from the SKCraft Launcher).
+First, you need to get the unmodified game .jar from Minecraft. Look into the `versions/` folder in your Minecraft data folder (you can also get it from the SKCraft Launcher).
 
 Before you modify the .jar, you should remove the manifest and signature files from the `META-INF/` folder. Afterwards, insert the .jar mods that you want.
 
