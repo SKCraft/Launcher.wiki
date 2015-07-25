@@ -8,21 +8,27 @@ Tutorial
     * [[Command Line Tools]]
 3. [[Configuring Self-Update]]
 
-Further reading:
+Launcher Features:
+
+* [[Fancy Launcher]]
+* [[Portable Mode]]
+* [[Hidden Modpacks]]
+* [[Deploying Server Modpacks]]
+* [[Launcher Arguments]]
+* [[Custom JAR]] (.jar mods)
+* [[Custom Version Manifest]]
+
+Customization:
+
+* [[Localization]]
+* [[News Page Guide]]
+* [[Using an IDE]] (Eclipse, IntelliJ)
+
+Additional Reading:
 
 * [[FAQ]]
 * [[Common Problems]]
-* [[Deploying Server Modpacks]]
-* [[Launcher Arguments]]
-* [[Portable Mode]]
-* [[Fancy Launcher]]
-* [[Localization]]
-* [[News Page Guide]]
-* [[Hidden Modpacks]]
-* [[Custom JAR]] (.jar mods)
-* [[Custom Version Manifest]]
-* [[Using an IDE]] (Eclipse, IntelliJ)
-* [[Free Website Hosting]]
+* [[Website Hosting]]
 * [[Getting Help]]
 
 Find the launcher useful?
