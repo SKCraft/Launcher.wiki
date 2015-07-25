@@ -36,4 +36,4 @@ These services don't give you a website hosting: they give you a full operating 
 * [RamNode](https://www.ramnode.com/)
 * [Linode](https://www.linode.com/)
 
-You can also browse [LowEndBox](http://lowendbox.com/) for additional options, though many of them may be unreliable, over capacity (too many customers on one physical machine) or have poor support.
+You can also browse [LowEndBox](http://lowendbox.com/) for additional options, though many of them may be unreliable, over capacity (one physical server is shared among too many customers) or have poor support.
