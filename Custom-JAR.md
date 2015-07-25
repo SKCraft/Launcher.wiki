@@ -4,9 +4,11 @@ This allows you to compile in your own .jar mods.
 
 ## Getting .jars
 
-You can normally get unmodified game .jars for Minecraft from the `versions/` folder within its main data folder. Remember that if you modify the .jar, you should remove the manifest and signature files from the `META-INF/` folder.
+You can normally get unmodified game .jars for Minecraft from the `versions/` folder from your Minecraft folder (you can also get it from the SKCraft Launcher).
 
-## Using Custom .jars
+Before you modify the .jar, you should remove the manifest and signature files from the `META-INF/` folder. Afterwards, insert the .jar mods that you want.
+
+## Using Your Custom .jar
 
 In your modpack's `src/` folder, place your custom .jar inside and name it `custom_jar.jar`. The launcher will automatically use it.
 
