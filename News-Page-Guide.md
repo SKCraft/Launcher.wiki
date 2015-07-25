@@ -28,4 +28,4 @@ newsUrl=http://example.com/news.html?version=%s
 
 ## Troubleshooting
 
-If no page loads at all (it's blank), you are probably using an overly complex page. This generally doesn't happen if you are building a from-scratch page for the browser.
+If no page loads at all (it's blank), you are probably using an overly complex page. This generally doesn't happen if you built a page from scratch specifically for the browser.
