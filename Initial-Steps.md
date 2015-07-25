@@ -7,7 +7,7 @@ If you ever need help during one of these steps, see [[Getting Help]].
 You will need:
 
 1. The ability to install things like Java on your computer
-2. A website to host files **OR** [Dropbox](https://www.dropbox.com) (need [[Free Website Hosting]]?)
+2. A website to host files **OR** [Dropbox](https://www.dropbox.com) (need [[free website hosting]]?)
 
 If you are using Dropbox, find your special public URL. It looks like `https://dl.dropboxusercontent.com/u/00000/`, where 00000 is your user ID, and it's linked to your "Public" folder. Only this URL works!
 
