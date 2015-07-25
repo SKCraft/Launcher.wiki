@@ -26,6 +26,10 @@ There should be a `upload/` folder now with the generated files.
 
 ![Generated Files](http://i.imgur.com/LLkHRSk.png)
 
+## Deploying the Server
+
+See [[Deploying Server Modpacks]].
+
 ## Generating a Package Listing
 
 There is no command line tool to do this. However, the format of packages.json is pretty simple so you should be able to generate it yourself easily.
