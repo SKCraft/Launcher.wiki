@@ -6,7 +6,9 @@ If you have PHP support, the Modpack Creator can generate a package listing file
 
 Make sure that in `launcher.properties`, you configure the  `packageListUrl` parameter so it has a "%s" that will be replaced with a (URL-encoded) copy of the game key that the user can set in the settings.
 
-For example, if the properties file had this:
+### How It Works
+
+For example, if your properties file looked like:
 
 ```ini
 packageListUrl=http://example.com/packages.json?key=%s
@@ -19,8 +21,6 @@ And in options, the user set this:
 It would load the following URL:
 
 `http://example.com/packages.json?key=secret`
-
-With this information, you could use it to show extra modpacks. To do so, however, you will need to write some server-side code.
 
 ## Manual Package Listing File
 
