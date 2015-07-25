@@ -1,14 +1,8 @@
 It is possible to create modpacks that only appear if the user enters a special "key."
 
-## Requirements
+If you have PHP support, the Modpack Creator can generate a package listing file for you automatically to support this feature. See [[Creating Modpacks]].
 
-You must be using a web host with scripting support. Dropbox will **not** work.
-
-While an example PHP script is provided below, it is best if you know some programming.
-
-## Setup
-
-In `launcher.properties` is a `packageListUrl` parameter. It can have a "%s" that will be replaced with a (URL-encoded) copy of the game key that the user can set in the settings.
+Make sure that in `launcher.properties`, you configure the  `packageListUrl` parameter so it has a "%s" that will be replaced with a (URL-encoded) copy of the game key that the user can set in the settings.
 
 For example, if the properties file had this:
 
@@ -25,6 +19,10 @@ It would load the following URL:
 `http://example.com/packages.json?key=secret`
 
 With this information, you could use it to show extra modpacks. To do so, however, you will need to write some server-side code.
+
+## Manual Package Listing File
+
+You can also manually set up the feature with the PHP script provided below. Your website needs PHP scripting support. Dropbox will **not** work.
 
 ## Example PHP Script
 
