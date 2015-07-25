@@ -22,6 +22,7 @@ Further reading:
 * [[Custom JAR]] (.jar mods)
 * [[Custom Version Manifest]]
 * [[Using an IDE]] (Eclipse, IntelliJ)
+* [[Free Website Hosting]]
 * [[Getting Help]]
 
 Find the launcher useful?
