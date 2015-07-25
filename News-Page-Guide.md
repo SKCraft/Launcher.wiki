@@ -8,7 +8,7 @@ In addition, make sure that your pages are not too complex. Your news page shoul
 
 ## Transparent Background
 
-The launcher is configured to have the web browser be transparent, so unless you set a background color on the webpage, the background of the launcher will show through. This is important for the [[Fancy Launcher]], but if you are using the regular boring launcher, then you should probably set a background.
+The launcher is configured to have the web browser be transparent, so unless you set a background color on the webpage, the background of the launcher will show through. Transparency is desired for the [[Fancy Launcher]], but if you are using the regular boring launcher, you should probably set a background.
 
 ```html
 <style>
