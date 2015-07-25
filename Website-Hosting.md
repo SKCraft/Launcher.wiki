@@ -30,7 +30,7 @@ Warning: These services may be unreliable. However, sometimes it's only the data
 
 ### Paid Virtual Private Servers
 
-These services don't give you a website hosting: they give you a full operating system (often Linux) on a shared machine so you can install your own web servers and configure it however you want. 
+These services don't give you a website hosting: they give you a full operating system (often Linux) on a shared machine (but you can't access other customers' files) so you can install your own web servers and configure it however you want. 
 
 * [DigitalOcean](https://www.digitalocean.com/)
 * [RamNode](https://www.ramnode.com/)
