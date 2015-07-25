@@ -2,6 +2,8 @@ It is possible to create modpacks that only appear if the user enters a special 
 
 If you have PHP support, the Modpack Creator can generate a package listing file for you automatically to support this feature. See [[Creating Modpacks]].
 
+## Launcher Setup
+
 Make sure that in `launcher.properties`, you configure the  `packageListUrl` parameter so it has a "%s" that will be replaced with a (URL-encoded) copy of the game key that the user can set in the settings.
 
 For example, if the properties file had this:
