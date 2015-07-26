@@ -153,7 +153,7 @@ To do updates:
 3. Generate a new package listing.
 4. Upload again.
 
-You do **not** need to delete the old upload folder. Just upload the new files on top of the old files, without replacing existing files in content/ and libraries/ so you don't waste time re-uploading them (you DO need to replace the .json files).
+You do **not** need to delete the old upload folder. Just upload the new files on top of the old files, without replacing existing files in content/ and libraries/ so you don't waste time re-uploading them.
 
 ## Next Steps
 
