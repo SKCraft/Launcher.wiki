@@ -153,7 +153,9 @@ To do updates:
 3. Generate a new package listing.
 4. Upload again.
 
-You do **not** need to delete the old upload folder. Just upload the new files on top of the old files, without replacing existing files in content/ and libraries/ so you don't waste time re-uploading them.
+You do **not** need to delete the old upload folder — just upload the new files on top of the old files, without replacing existing files in `content/` and `libraries/` so you don't waste time re-uploading them.
+
+And remember to upload in binary mode if you use FTP.
 
 ## Next Steps
 
