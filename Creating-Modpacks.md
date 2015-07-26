@@ -153,6 +153,8 @@ To do updates:
 3. Generate a new package listing.
 4. Upload again.
 
+You do **not** need to delete the old upload folder. Just upload the new files on top of the old files, without replacing existing files so you don't waste time re-uploading them.
+
 ## Next Steps
 
 At this point,
