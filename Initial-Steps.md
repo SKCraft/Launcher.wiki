@@ -1,6 +1,6 @@
 If you ever need help during one of these steps, see [[Getting Help]].
 
-**License Information:** The launcher is licensed under the open source GPL license. If you make changes to the launcher's source code, you are legally obligated to release those changes if you release your launcher copy.
+**License Information:** The launcher is licensed under the open source LGPL license. If you make changes to the launcher's source code, you are legally obligated to release those changes if you release your launcher copy.
 
 ## Requirements
 
