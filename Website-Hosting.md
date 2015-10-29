@@ -40,3 +40,7 @@ _Note:_ "Managed" vs "Unmanaged" — with an unmanaged service, you are your own
 | [Freehostia](http://www.freehostia.com/) | Free | Shared Hosting |  | Potentially unreliable |
 | [5 GB Free](https://5gbfree.com/) | Free | Shared Hosting |  | Potentially unreliable |
 | [000webhost](http://www.000webhost.com/) | Free | Shared Hosting |  | Potentially unreliable; hacked and customer database stolen in October 2015 |
+
+## Alternatives
+
+[LowEndBox](http://lowendbox.com/) is a well-known Virtual Private Server review website, although it primarily features _the super cheap_ options so watch out for unreliable services.
