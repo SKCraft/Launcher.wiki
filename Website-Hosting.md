@@ -1,39 +1,31 @@
 If you don't have an older Dropbox account with the "Public" folder, you could try the following places for hosting a website:
 
-### Free Git Hosting
+## Well Known, Trusted Companies
 
-These sites let you upload a "Git repository" and then serve it as a website. However, realistically you shouldn't use this for hosting .jars.
+| Name | Price | Type | Features | Notes |
+|---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
+| [OpenShift](https://openshift.redhat.com) | Free | Cloud Hosting | 1 GB space, PHP | Need to [learn how to use Git](https://www.google.com/search?q=Git) |
+| [Amazon AWS](https://aws.amazon.com/s3/pricing/) | Free for 1 year | Cloud Hosting |  |  |
+| [DreamHost](https://www.dreamhost.com/) | Paid | Shared Hosting, Cloud Hosting, Virtual Private Servers, Dedicated Servers |  | Very long running company |
+| [DigitalOcean](https://www.digitalocean.com/) | Paid | Virtual Private Servers |  | Reliable |
+| [RamNode](https://www.ramnode.com/) | Paid | Virtual Private Servers |  | Reliable |
+| [Linode](https://www.linode.com/) | Paid | Virtual Private Servers |  | Reliable |
 
-* [GitHub](https://www.github.com) pages
-* [BitBucket](https://confluence.atlassian.com/display/BITBUCKET/Publishing+a+Website+on+Bitbucket)
+## Reliable, But Not Recommended
 
-### Free Static File Hosting
+| Name | Price | Type | Features | Notes |
+|---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
+| [GitHub](https://www.github.com) pages | Free | Static Hosting | Unlimited space | Your website might be taken down by modders using the DMCA |
+| [BitBucket](https://confluence.atlassian.com/display/BITBUCKET/Publishing+a+Website+on+Bitbucket) | Free | Static Hosting | Unlimited space | We don't know how well this works |
 
-* [Amazon AWS](https://aws.amazon.com/s3/pricing/) (free for a year) 
-* [BitBalloon](https://www.bitballoon.com/)
-* [Divshot](https://divshot.com/pricing) (1 GB bandwidth max)
-* [Forge](https://getforge.com/features) (1 GB bandwidth max)
-* [Netlify](https://www.netlify.com/) (1 GB bandwidth max)
+## Potentially Unreliable
 
-### Free Hosting
-
-Warning: These services may be unreliable. However, sometimes it's only the database server that is unreliable, but you won't be needing that.
-
-* [Freehostia](http://www.freehostia.com/)
-* [5 GB Free](https://5gbfree.com/)
-* [000webhost](http://www.000webhost.com/)
-
-### Paid Hosting
-
-* [DreamHost](https://www.dreamhost.com/)
-* [Amazon AWS](https://aws.amazon.com/s3/pricing/) (free for a year) 
-
-### Paid Virtual Private Servers
-
-These services don't give you a website hosting: they give you a full operating system (often Linux) on a shared machine (but you can't access other customers' files) so you can install your own web servers and configure it however you want. 
-
-* [DigitalOcean](https://www.digitalocean.com/)
-* [RamNode](https://www.ramnode.com/)
-* [Linode](https://www.linode.com/)
-
-You can also browse [LowEndBox](http://lowendbox.com/) for additional options, though many of them may be unreliable, over capacity (one physical server is shared among too many customers) or have poor support.
+| Name | Price | Type | Features | Notes |
+|---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
+| [BitBalloon](https://www.bitballoon.com/) | Free | Static Hosting |  | We have no experience with this; company might disappear randomly without notice |
+| [Divshot](https://divshot.com/pricing) | Free | Static Hosting | 1 GB bandwidth | We have no experience with this; company might disappear randomly without notice |
+| [Forge](https://getforge.com/features) | Free | Static Hosting | 1 GB bandwidth | We have no experience with this; company might disappear randomly without notice |
+| [Netlify](https://www.netlify.com/) | Free | Static Hosting | 1 GB bandwidth | We have no experience with this; company might disappear randomly without notice |
+| [Freehostia](http://www.freehostia.com/) | Free | Shared Hosting |  | Potentially unreliable |
+| [5 GB Free](https://5gbfree.com/) | Free | Shared Hosting |  | Potentially unreliable |
+| [000webhost](http://www.000webhost.com/) | Free | Shared Hosting |  | Potentially unreliable; hacked and customer database stolen in October 2015 |
