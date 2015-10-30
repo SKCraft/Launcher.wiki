@@ -1,8 +1,15 @@
-The bootstrap program:
+The bootstrap is a separate program used to self-update the launcher. Following thee instructions will generate the bootstrap program.
 
-1. Downloads the launcher from your website.
-2. Chooses a standard folder to store the launcher's files (in My Documents or the home folder).
-3. Updates the launcher automatically.
+## What The Boostrapper Does
+
+1. When the boostrapper loads, it picks a folder to store the launcher's files and modpacks ([here's the code](https://github.com/SKCraft/Launcher/blob/master/launcher-bootstrap/src/main/java/com/skcraft/launcher/Bootstrap.java#L193)).
+2. If the launcher has already been downloaded (it checks in the `launcher/` folder), the boostrapper will run the launcher.
+3. If not:
+    1. A `latest.json` file from your website is fetched (you make this file below).
+    2. The URL to the launcher in the `latest.json` file is used to download the real launcher.
+    3. The launcher is run.
+
+How does update work? The boostrap doesn't actually update: the launcher does. The next time the boostrapper is launched, the bootstrapper uses the newest downloaded version.
 
 ## latest.json
 
