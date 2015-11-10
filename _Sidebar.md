@@ -8,6 +8,7 @@ Tutorial
     * [[Command Line Tools]]
 3. [[Configuring Self-Update]]
 4. [[Examples]]
+
 Launcher Features:
 
 * [[Fancy Launcher]]
