@@ -1,4 +1,4 @@
-# This Is Some Live Examples Made By Some People!
+# Live Examples
 
 This Is A Live Example Of jtrent238's Mod Packs!
 
