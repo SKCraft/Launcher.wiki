@@ -4,4 +4,5 @@
 
 > Launcher: http://bit.ly/1HGsMtc
 > Website: http://bit.ly/1PBbWCs
+> [http://jtrent238.ultimatefreehost.in/Launcher/JTMinecraftLauncher.jar](http://jtrent238.ultimatefreehost.in/img/download.jpg)
 > ![](http://puu.sh/lfV1f/0261eed7a0.jpg)
