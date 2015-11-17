@@ -29,6 +29,11 @@ In the following steps, you will generate a "public/private key pair." You give 
 
    ![Public key](https://i.imgur.com/KTfO1Fo.png)
 
+At this point, you should have:
+
+* A private key file
+* A public key (copy and pasted)
+
 ## Setting Up OpenShift
 
 1. Go to [OpenShift](http://www.openshift.com) and register an account.
@@ -46,6 +51,13 @@ In the following steps, you will generate a "public/private key pair." You give 
 
    ![](https://i.imgur.com/50SM8jI.png)
 
+At this point, you should have:
+
+* A private key file
+* A public key (copy and pasted)
+* Your hostname (SOMETHING_HERE.rhcloud.com)
+* Your username (a bunch of numbers and letters like 6d6354ece40846bf7fca65dfabd5d9d4)
+
 ## Uploading with Filezilla
 
 1. Open FileZilla.
@@ -55,10 +67,10 @@ In the following steps, you will generate a "public/private key pair." You give 
    ![](https://i.imgur.com/AiacWjF.png)
 
 4. Browse to the **app-root/runtime/repo** folder.
-5. Upload your files (from the `_upload` folder).
+5. Upload your files, which should be the **contents** of your `_upload` folder (don't upload the `_upload` folder itself!).
 
    ![](https://i.imgur.com/vBKJMN7.png)
 
 ## Visit Your Website
 
-Use the host that you recorded earlier and visit it. For example, if your hostname was `http://demo-yourname.rhcloud.com`, you would try `http://demo-yourname.rhcloud.com/packages.php`.
+Use the host that you recorded earlier and visit it. For example, if your hostname was `http://SOMETHING_HERE.rhcloud.com`, you would try `http://SOMETHING_HERE.rhcloud.com/packages.php`.
