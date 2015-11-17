@@ -1,7 +1,7 @@
 This tutorial let you setup a free website at OpenShift using Windows. The tutorial consists of three major parts:
 
 1. Generating of your private and public keys, which is like your password for OpenShift.
-2. Creating an OpenShift account and registration of an app.
+2. Creating an OpenShift account and registering an app.
 3. Connecting to your website so you can upload files.
 
 First, download and/or install:
