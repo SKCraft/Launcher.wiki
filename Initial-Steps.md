@@ -7,7 +7,7 @@ If you ever need help during one of these steps, see [[Getting Help]].
 You will need:
 
 1. The ability to install things like Java on your computer
-2. A website to host files **OR** [Dropbox](https://www.dropbox.com) (need [[website hosting]]?)
+2. A website to host files. Older [Dropbox](https://www.dropbox.com) accounts with a Public folder work (newer accounts do NOT work). OR you can check out our [[OpenShift Tutorial (Windows)]] for free website hosting. If you want to see other options, see our [[website hosting]] page.
 
 If you are using Dropbox, find your special public URL. It looks like `https://dl.dropboxusercontent.com/u/00000/`, where 00000 is your user ID, and it's linked to your "Public" folder. Only this URL works!
 
