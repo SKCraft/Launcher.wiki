@@ -67,7 +67,7 @@ At this point, you should have:
    ![](https://i.imgur.com/AiacWjF.png)
 
 4. At this point, you *should* be connected to your website's files. Only files in a certain folder can be accessed by a web browser though, so browse to the **app-root/runtime/repo** folder on the right.
-5. Drag files into the (lower) right pane to upload your files. If you haven't created a modpack, just CAN upload some test image file for now. If you already generated a modpack with the tools, then you need to upload the **contents** of your `_upload` folder (but don't upload the `_upload` folder itself!).
+5. Drag files into the (lower) right pane to upload your files. You can also delete the existing files if you want. If you haven't created a modpack, just can upload some test image file for now. If you already generated a modpack with the tools, then you need to upload the **contents** of your `_upload` folder (but don't upload the `_upload` folder itself!).
 
    ![](https://i.imgur.com/vBKJMN7.png)
 
@@ -76,3 +76,9 @@ At this point, you should have:
 Use the hostname that you recorded earlier and visit it. For example, if your hostname was `http://SOMETHING_HERE.rhcloud.com`, you would try `http://SOMETHING_HERE.rhcloud.com/SOME_FILE`.
 
 If you uploaded a generated modpack, then you probably want `http://SOMETHING_HERE.rhcloud.com/packages.php`.
+
+## Downsides with Free
+
+The main downside with OpenShift if you're not paying is that it will temporarily "pause" your website if no one visits it in 24 hours. Once your website is paused, the first time someone visits it again, it may take a few seconds before your website starts working.
+
+Some people work around this by using a different free service that periodically pings/visits their OpenShift website, but obviously this is on you.
