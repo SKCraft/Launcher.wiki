@@ -67,10 +67,12 @@ At this point, you should have:
    ![](https://i.imgur.com/AiacWjF.png)
 
 4. Browse to the **app-root/runtime/repo** folder.
-5. Upload your files, which should be the **contents** of your `_upload` folder (don't upload the `_upload` folder itself!).
+5. Drag files into the right pane to upload your files. If you haven't created a modpack, just upload some test image file for now. If you already generated a modpack with the tools, upload the **contents** of your `_upload` folder (but don't upload the `_upload` folder itself!).
 
    ![](https://i.imgur.com/vBKJMN7.png)
 
 ## Visit Your Website
 
-Use the host that you recorded earlier and visit it. For example, if your hostname was `http://SOMETHING_HERE.rhcloud.com`, you would try `http://SOMETHING_HERE.rhcloud.com/packages.php`.
+Use the hostname that you recorded earlier and visit it. For example, if your hostname was `http://SOMETHING_HERE.rhcloud.com`, you would try `http://SOMETHING_HERE.rhcloud.com/SOME_FILE`.
+
+If you uploaded a generated modpack, then you probably want `http://SOMETHING_HERE.rhcloud.com/packages.php`.
