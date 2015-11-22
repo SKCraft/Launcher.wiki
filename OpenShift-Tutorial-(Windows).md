@@ -66,8 +66,8 @@ At this point, you should have:
 
    ![](https://i.imgur.com/AiacWjF.png)
 
-4. Browse to the **app-root/runtime/repo** folder.
-5. Drag files into the right pane to upload your files. If you haven't created a modpack, just upload some test image file for now. If you already generated a modpack with the tools, upload the **contents** of your `_upload` folder (but don't upload the `_upload` folder itself!).
+4. At this point, you *should* be connected to your website's files. Only files in a certain folder can be accessed by a web browser though, so browse to the **app-root/runtime/repo** folder on the right.
+5. Drag files into the (lower) right pane to upload your files. If you haven't created a modpack, just CAN upload some test image file for now. If you already generated a modpack with the tools, then you need to upload the **contents** of your `_upload` folder (but don't upload the `_upload` folder itself!).
 
    ![](https://i.imgur.com/vBKJMN7.png)
 
