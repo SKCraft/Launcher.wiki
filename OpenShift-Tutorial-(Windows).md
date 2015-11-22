@@ -81,6 +81,8 @@ If you uploaded a generated modpack, then you probably want `http://SOMETHING_HE
 
 The main downside with OpenShift if you're not paying is that it will temporarily "pause" your website if no one visits it in 24 hours. Once your website is paused, the first time someone visits it again, it may take a few seconds before your website starts working.
 
-Some people work around this by using a different free service that periodically pings/visits their OpenShift website, but obviously this is on you.
+If at least one person plays your modpack every day, then this will not be a problem.
+
+Some people work around pausing by using a free "ping" service that periodically pings/visits their OpenShift website, but obviously this is on you.
 
 As of writing, OpenShift is about $15/month for the lowest tier, which is not exorbitant but not particularly cheap. See the [[Website Hosting]] page for other options, free or paid.
