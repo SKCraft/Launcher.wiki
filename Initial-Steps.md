@@ -1,18 +1,25 @@
-If you ever need help during one of these steps, see [[Getting Help]].
+These set of tutorials help you distribute a modpack with the launcher. The tutorial is aimed towards someone with little technical knowledge.
 
-**License Information:** The launcher is licensed under the open source LGPL license. If you make changes to the launcher's source code, you are legally obligated to release those changes if you release your launcher copy.
+There are four major parts:
+
+1. First, the tutorial asks you to run some simple commands to create an executable launcher. At this point, the launcher doesn't have your own custom graphics or title yet.
+2. Then, it asks you to upload some sample files to a website to make sure you can get it to work.
+3. Then, you are given a tour of the modpack creation tools. You'll be able to test if your modpack works.
+4. Lastly, you are told how you can customize the launcher so it has your graphics, your name, and it's linked to your modpacks.
+
+You'll have something to test after every major step, so you can tell if everything is working for you.
+
+If you ever need help during one of these steps, see [[Getting Help]].
 
 ## Requirements
 
-You will need:
+Most of the tutorial just involves clicking buttons, entering values, or putting files in the right folder.
 
-1. The ability to install things like Java on your computer
-2. A website to host files. Older [Dropbox](https://www.dropbox.com) accounts with a Public folder work (newer accounts do NOT work). OR you can check out our [[OpenShift Tutorial (Windows)]] for free website hosting. If you want to see other options, see our [[website hosting]] page.
+However, the exception is that you need to have a website you can put files on. If you already have one, you can skip this section.
 
-If you are using Dropbox, find your special public URL. It looks like `https://dl.dropboxusercontent.com/u/00000/`, where 00000 is your user ID, and it's linked to your "Public" folder. Only this URL works!
+Don't worry if you don't have a website! Fortunately, there's OpenShift, which provides free website hosting. If you want to use OpenShift, we currently have [tutorial for users of Microsoft Windows](https://github.com/SKCraft/Launcher/wiki/OpenShift-Tutorial-%28Windows%29). If you use Mac OS X or Linux, then I'm afraid we haven't written one yet (but [[check out our forums|Getting Help]] and we'll see about helping you).
 
-If you are going to share your modpack with hundreds of users, Dropbox is not the way to go.
-
+Instead of OpenShift, **Dropbox might work too, but you need an old account with a "Public" folder** because Dropbox removed this feature for new users. Use our [user ID finder tool](https://github.com/SKCraft/Launcher/releases/download/creator-2.0.1/dropboxgetuser.jar) and then your "website" is at `https://dl.dropboxusercontent.com/u/00000/` where 00000 is your ID. To test if it works, put an  image.jpg file into your Public folder, and then check if `https://dl.dropboxusercontent.com/u/YOUR_USER_ID/image.jpg` loads.
 ## Compiling the Launcher
 
 1. Install the [Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (version 8 or newer required!).
@@ -41,6 +48,8 @@ You will find several .jars that were just created in the following folders:
 In all these folders will be two .jar files, but **always use the one ending in -all.jar**!
 
 Now, if you want to run the launcher, double click the -all.jar in launcher/build/libs. Try the fancy black one too. Also try the "creator-tools" one (NOTE: the creator tools require Java 8+, unlike the launcher which only requires Java 6+).
+
+**License Information:** The launcher is licensed under the open source LGPL license. If you make changes to the launcher's source code, you are legally obligated to release those changes if you release your launcher copy.
 
 ## Upload Sample Files
 
