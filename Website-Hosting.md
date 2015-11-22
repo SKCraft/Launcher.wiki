@@ -11,6 +11,8 @@ If you don't have an older Dropbox account with the "Public" folder, you could t
 | [Linode](https://www.linode.com/) :star: | Paid | Virtual Private Servers |  | Reliable |
 | [Amazon AWS](https://aws.amazon.com/s3/pricing/) | Free for 1 year | Cloud Hosting |  |  |
 
+Note: Students get the [GitHub Student Pack](https://education.github.com/pack), which gives $50 in DigitalOcean credit (good for 1 year of lowest tier hosting).
+
 ## Reliable, But Not Recommended
 
 | Name | Price | Type | Features | Notes |
