@@ -1,6 +1,6 @@
 These set of tutorials help you distribute a modpack with the launcher. The tutorial is aimed towards someone with little technical knowledge.
 
-> Here Is a [YouTube]() video By: [jtrent238](https://github.com/jtrent238) to help you out.
+> Here Is a [YouTube](https://www.youtube.com/watch?v=-LsYZt57HYM) video By: [jtrent238](https://github.com/jtrent238) to help you out.
 
 There are four major parts:
 
