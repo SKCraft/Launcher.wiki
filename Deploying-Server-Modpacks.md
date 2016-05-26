@@ -18,7 +18,7 @@ You can use the server deploy tool from within the Modpack Creator:
 Get the .jar from the `launcher-builder/build/libs/` folder.
 
 ```
-java -cp launcher-builder-X.Y.Z-SNAPSHOT-all com.skcraft.launcher.builder.ServerCopyExport
+java -cp launcher-builder-X.Y.Z-SNAPSHOT-all.jar com.skcraft.launcher.builder.ServerCopyExport
   --source src
   --dest /path/to/server/dir/
 ```
