@@ -5,7 +5,7 @@
 
 > This Is A Live Example Of [jtrent238](https://github.com/jtrent238)'s Mod Packs!
 
-> Launcher: http://bit.ly/1HGsMtc
+> Launcher: http://bit.ly/296A9St
 > Website: http://bit.ly/1PBbWCs
 
 > ![](http://puu.sh/lfV1f/0261eed7a0.jpg)
