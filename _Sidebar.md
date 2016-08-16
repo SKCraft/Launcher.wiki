@@ -7,7 +7,6 @@ Tutorial
     * [[Optional Features]]
     * [[Command Line Tools]]
 3. [[Configuring Self-Update]]
-4. [[Live Examples]]
 
 Launcher Features:
 
