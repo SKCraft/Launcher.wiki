@@ -32,10 +32,6 @@ You can also change the version to `build.gradle` to whatever you want. Unlike t
 
 Take the launcher file and run it through the [pack200 tool](http://docs.oracle.com/javase/7/docs/technotes/tools/share/pack200.html) that comes with the JDK. Upload this to the website and also change the URL in latest.json (also on your site).
 
-**How to use Pack200 on Windows**
-
-Copy `pack200.exe` and `jli.dll` from the JDK folder, to the `launcher\build\libs` folder. Use CD to get to the folder using the Command Prompt. Run the following code, and you should have a .pack file
-
 ```
 pack200 --no-gzip launcher.jar.pack launcher-X.Y.Z-all.jar
 ```
