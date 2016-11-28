@@ -1,10 +1,4 @@
-Get the latest Modpack Creator tools: https://github.com/SKCraft/Launcher/releases
-
-Downloads come in three forms:
-
-* A Windows installer (ModpackCreator**Setup**-XX.exe)
-* A standalone Windows version (ModpackCreator-XX.exe)
-* A .jar for Linux and Mac OS X (modpack-creator-XX.jar)
+Get the latest Modpack Creator tools: https://github.com/SKCraft/Launcher/wiki/Initial-Steps#what-was-just-created
 
 ## Create a Workspace
 
