@@ -4,7 +4,6 @@ If you don't have an older Dropbox account with the "Public" folder, you could t
 
 | Name | Price | Type | Features | Notes |
 |---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
-| [OpenShift](https://openshift.redhat.com) :star: | Free | Cloud Hosting | 1 GB space, PHP | See our [[OpenShift Tutorial (Windows)]] |
 | [DreamHost](https://www.dreamhost.com/) :star: | Paid | Shared Hosting, Cloud Hosting, Virtual Private Servers, Dedicated Servers |  | Very long running company |
 | [DigitalOcean](https://www.digitalocean.com/) :star: | Paid | Virtual Private Servers |  | Reliable |
 | [RamNode](https://www.ramnode.com/) :star: | Paid | Virtual Private Servers |  | Reliable |
