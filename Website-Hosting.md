@@ -17,14 +17,13 @@ Note: Students can get the [GitHub Student Pack](https://education.github.com/pa
 | Name | Price | Type | Features | Notes |
 |---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
 | [GitHub](https://www.github.com) pages | Free | Static Hosting | Unlimited space | Your website might be taken down by modders using the DMCA |
-| [BitBucket](https://confluence.atlassian.com/display/BITBUCKET/Publishing+a+Website+on+Bitbucket) | Free | Static Hosting | Unlimited space | We don't know how well this works |
+| [BitBucket](https://confluence.atlassian.com/bitbucket/publishing-a-website-on-bitbucket-cloud-221449776.html) | Free | Static Hosting | Unlimited space | We don't know how well this works |
 
 ## Potentially Unreliable
 
 | Name | Price | Type | Features | Notes |
 |---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
 | [BitBalloon](https://www.bitballoon.com/) | Free | Static Hosting |  | We have no experience with this; company might disappear randomly without notice |
-| [Divshot](https://divshot.com/pricing) | Free | Static Hosting | 1 GB bandwidth | We have no experience with this; company might disappear randomly without notice |
 | [Forge](https://getforge.com/features) | Free | Static Hosting | 1 GB bandwidth | We have no experience with this; company might disappear randomly without notice |
 | [Netlify](https://www.netlify.com/) | Free | Static Hosting | 1 GB bandwidth | We have no experience with this; company might disappear randomly without notice |
 | [Freehostia](http://www.freehostia.com/) | Free | Shared Hosting |  | Potentially unreliable |
