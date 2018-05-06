@@ -1,4 +1,6 @@
-If you don't have an older Dropbox account with the "Public" folder, you could try the following places for hosting a website.
+~~If you don't have an older Dropbox account with the "Public" folder, you could try the following places for hosting a website.~~
+
+As of 2017-09-01 Dropbox has disabled the Public folder for **all** accounts. ( [Source](https://www.dropbox.com/help/files-folders/public-folder) )
 
 ## Well Known, Trusted Companies
 
