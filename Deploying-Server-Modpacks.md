@@ -8,7 +8,7 @@ The deploy will also not build the server for you (Forge server, Cauldron, etc.)
 
 You can use the server deploy tool from within the Modpack Creator:
 
-1. Select "Deploy Server" under "Tools"
+1. Select "Deploy Server" under "Build"
 2. Select an output directory:
 
     ![Deploy Server](http://i.imgur.com/itVjN5K.png)
