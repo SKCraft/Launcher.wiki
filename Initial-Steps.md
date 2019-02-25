@@ -22,7 +22,7 @@ Don't worry if you don't have a website! Fortunately, there's OpenShift, which p
 Instead of OpenShift, **Dropbox might work too, but you need an old account with a "Public" folder** because Dropbox removed this feature for new users. Use our [user ID finder tool](https://github.com/SKCraft/Launcher/releases/download/creator-2.0.1/dropboxgetuser.jar) and then your "website" is at `https://dl.dropboxusercontent.com/u/00000/` where 00000 is your ID. To test if it works, put an  image.jpg file into your Public folder, and then check if `https://dl.dropboxusercontent.com/u/YOUR_USER_ID/image.jpg` loads.
 ## Compiling the Launcher
 
-1. Install the [Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (version 8 or newer required!).
+1. Install the [Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (version 8, 9 & 10 have broken support for the Fancy Launcher ( commit https://github.com/SKCraft/Launcher/commit/40b5fb838c1af16812653e002fe851a64696cced ).
 2. Download [the source code](https://github.com/SKCraft/Launcher/archive/master.zip).
 3. Extract it somewhere.
 2. Do one of the following in the extracted folder:
