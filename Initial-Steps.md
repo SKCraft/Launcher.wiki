@@ -21,7 +21,7 @@ Don't worry if you don't have a website! Fortunately, there's OpenShift, which p
 
 ## Compiling the Launcher
 
-1. Install the [Java 8 Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (9 & 10 have broken support for the Fancy Launcher see [this commit](https://github.com/SKCraft/Launcher/commit/40b5fb838c1af16812653e002fe851a64696cced) ). Set your `JAVA_HOME` environment variable to point to your JDK install. Google/search engine will assist. If your too lazy [here](http://bfy.tw/NOip)
+1. Install the [Java 8 Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (9 & 10 have broken support for the Fancy Launcher see [this commit](https://github.com/SKCraft/Launcher/commit/40b5fb838c1af16812653e002fe851a64696cced) ). Set your `JAVA_HOME` environment variable to point to your JDK install. Google/search engine will assist. If you're too lazy [here](http://bfy.tw/NOip)
 2. Download [the source code](https://github.com/SKCraft/Launcher/archive/master.zip).
 3. Extract it somewhere.
 4. Do one of the following in the extracted folder:
