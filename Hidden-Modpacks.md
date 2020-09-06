@@ -41,7 +41,7 @@ function getPackageData($pathname) {
             'name' => $data->name,
             'title' => isset($data->title) ? $data->title : $data->name,
             'version' => $data->version,
-            'location' => basename($file),
+            'location' => $pathname,
             'priority' => 1,
         ];
     } else {
@@ -64,7 +64,7 @@ $document = [
 // Get packages in the same folder
 foreach ($files as $file) {
     $data = getPackageData($file);
-    if ($data !== null) {}
+    if ($data !== null) {
         $document['packages'][] = $data;
     }
 }
