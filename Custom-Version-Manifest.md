@@ -9,10 +9,13 @@ For every version of Minecraft, there is an associated version manifest file.
 
 ## Mod Loaders
 
-Mod loaders like Forge, LiteLoader, and a small minority of other mods make modifications to the version manifest. Changes include:
+Mod loaders like Forge, LiteLoader, Fabric, and a small minority of other mods make modifications to the version manifest. Changes include:
 
 * Adding more libraries to the list
-* Modifying the command line arguments and adding `--tweakClass` (tweak classes can be considered Mojang's simple method of modding Minecraft)
+* Changing the main class
+* Appending to or replacing the command line arguments
+
+You can check the embedded version manifest of your loader-based packs if you're curious about what changes are made.
 
 ## Sourcing the Version Manifest
 
