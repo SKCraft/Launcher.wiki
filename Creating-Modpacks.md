@@ -28,7 +28,7 @@ Let's start creating modpacks!
 Modpacks are structured like Minecraft's folder, so you have a config folder, a mods folder, a resourcepacks folder, and so on.
 
 1. Click "Open" to reveal the folder for your modpack.
-2. Put Forge and LiteLoader **installers** (NOT universal .jars) into the `loaders/` folder.
+2. Put Forge and LiteLoader **installers** (NOT universal .jars) or Fabric Loader into the `loaders/` folder.
 3. Anything you want downloaded to the client, like configuration and mods, goes into the `src/` folder.
 
 If you ever need examples, check the `sample-files` folder from the launcher download to see example (but fake) modpacks.
