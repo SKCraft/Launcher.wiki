@@ -52,6 +52,8 @@ The `_CLIENT` folder will **not** exist in the final output. For server files, u
 
 You can have select mods be downloaded from a URL other than your website where you will host the modpack.
 
+As of `67f3fc1`, the target file no longer has to be present at build time - the builder will automatically download the file from the specified URL if missing.
+
 1. Create a ".url.txt" file alongside the .jar, as illustrated below.
 
 	![Custom URL](http://i.imgur.com/Jif53Nc.png)
@@ -63,6 +65,12 @@ You can have select mods be downloaded from a URL other than your website where 
 You may want to do this if the mod author asks you to redirect downloads to his or her own site, as it may record statistics.
 
 **Note:** You need to make sure that the .jar that you have is the exact same version as the one at the URL, otherwise the launcher may keep redownloading the file because it thinks the downloaded file has been corrupted since last update.
+
+You can add a SHA1 hash on the second line of the file, which will cause the builder to redownload the file if it doesn't match:
+
+![Hash example](https://i.imgur.com/ogX65Uo.png)
+
+If no hash is present, the builder assumes the file is correct. You can delete the corresponding target file before building to force a redownload at any time.
 
 ### Optional Features
 
