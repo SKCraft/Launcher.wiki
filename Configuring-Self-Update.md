@@ -13,14 +13,15 @@ How does update work? The boostrap doesn't actually update: the launcher does. T
 
 ## latest.json
 
-One of the sample files is `latest.json`. In it, it contains a link to a **pack-compressed** version of the launcher for download, as well as the latest launcher version.
+One of the sample files is `latest.json`. In it, it contains a link to a copy of the launcher for download, as well as the latest launcher version.
 
 The file looks like:
 
 ```json
 {
     "version": "4.0.1",
-    "url": "http://example.com/versions/4.0.1.jar.pack"
+    "url": "http://example.com/versions/4.0.1.jar",
+    "packed": false
 }
 ```
 
@@ -28,7 +29,17 @@ The version should correspond to the version in `build.gradle` (in the source co
 
 You can also change the version to `build.gradle` to whatever you want. Unlike the package/modpack version, this version **must** be a proper version string (X.Y.Z), and you should always increase it. Note that 1.1.10 is greater than 1.1.9, and 1.2.0 is greater than both 1.1.9 and 1.1.10.
 
-## Creating the .jar.pack
+## Backwards compatibility
+
+Older versions of the launcher required the launcher JAR to be compressed with the `pack200` compression tool. However, this tool was deprecated in Java 11 and removed completely in Java 14. This poses a problem for us, because until recently the bootstrapper and launcher both assume the launcher download will be packed - but will fail to unpack it if the user has a Java version above 14.
+
+If you have previously been distributing packed launchers - you can continue by specifying `packed` as `true` in the latest.json file, and providing a link to a JAR compressed with pack200. However, be warned that this may not work for some users, and support will further dwindle as Java releases continue.
+
+It's recommended instead to provide one last packed update for old clients - update to a launcher version past [`ffd3e54f`](https://github.com/SKCraft/Launcher/commit/ffd3e54fc8d20a16acccb40d0ebc0472dc9495f3) and, crucially, change the location that it looks towards for updates (you should also update your bootstrapper for new users). For example, create a new update JSON at `https://example.com/latest-v2.json` with `packed` set to `false` and only update that file with new launcher updates from now on. This allows you to maintain basic support for old clients while ensuring new users with new Java versions can use the launcher.
+
+In future the `packed` key will be ignored when pack200 support is removed completely.
+
+### Creating the .jar.pack (LEGACY ONLY - SEE ABOVE)
 
 Take the launcher file and run it through the [pack200 tool](http://docs.oracle.com/javase/7/docs/technotes/tools/share/pack200.html) that comes with the JDK. Upload this to the website and also change the URL in latest.json (also on your site).
 
@@ -58,7 +69,7 @@ latestUrl=http://example.com/latest.json
 ```
 
 * "homeFolderWindows" is the folder in "My Documents" (i.e. `C:\Users\Name\Documents\Example Launcher`)
-* "homeFolder" is the folder in the user's home folder (i.e. `/home/.examplelauncher`)
+* "homeFolder" is the folder in the user's home folder (i.e. `/home/user/.examplelauncher`)
 * "launcherClass" does not need to be changed unless you are using the [[Fancy Launcher]]
 * "latestUrl" should point to `latest.json` on your website
 
