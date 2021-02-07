@@ -44,9 +44,9 @@ You will find several .jars that were just created in the following folders:
 * `launcher-bootstrap/build/libs/` has the wrapper program that auto-updates.
 * `launcher-builder/build/libs/` has command-line tools for creating modpacks.
 
-In all these folders will be two .jar files, but **always use the one ending in -all.jar**!
+As long as this is a clean build, there should only be 1 jar in each folder.
 
-Now, if you want to run the launcher, double click the -all.jar in launcher/build/libs. Try the fancy black one too. Also try the "creator-tools" one (NOTE: the creator tools require Java 8+, unlike the launcher which only requires Java 6+).
+Now, if you want to run the launcher, double click the .jar in launcher/build/libs. Try the fancy black one too. Also try the "creator-tools" one (NOTE: the creator tools require Java 8+, unlike the launcher which only requires Java 6+).
 
 **License Information:** The launcher is licensed under the open source LGPL license. If you make changes to the launcher's source code, you are legally obligated to release those changes if you release your launcher copy.
 
