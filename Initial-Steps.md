@@ -21,7 +21,7 @@ Don't worry if you don't have a website! Fortunately, there's OpenShift, which p
 
 ## Compiling the Launcher
 
-1. Install the [Java 8 Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (9 & 10 have broken support for the Fancy Launcher see [this commit](https://github.com/SKCraft/Launcher/commit/40b5fb838c1af16812653e002fe851a64696cced) ). Set your `JAVA_HOME` environment variable to point to your JDK install. Google/search engine will assist. If you're too lazy [here](http://bfy.tw/NOip)
+1. Install the [Java 8 Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Set your `JAVA_HOME` environment variable to point to your JDK install. Google/search engine will assist. If you're too lazy [here](http://bfy.tw/NOip)
 2. Download [the source code](https://github.com/SKCraft/Launcher/archive/master.zip).
 3. Extract it somewhere.
 4. Do one of the following in the extracted folder:
@@ -52,17 +52,14 @@ Now, if you want to run the launcher, double click the .jar in launcher/build/li
 
 ## Upload Sample Files
 
-We recommend uploading the sample (but fake) modpacks to your web server or Dropbox so we can see if your setup works. 
+We recommend uploading the sample (but fake) modpacks to your web server so we can see if your setup works. 
 
 1. Find the `sample-files/upload/` folder and upload its contents to your website.
 	* If you are using FTP to upload, make sure to upload in "binary mode."
-	* If you are using Dropbox, put it into your Public folder.
 2. Try visiting the following URLs, where `http://example.com` is your site instead:
 	* `http://example.com/news.html`
 	* `http://example.com/packages.json`
 	* `http://example.com/latest.json`
-
-(If you are using Dropbox, remember that the links must start with `https://dl.dropboxusercontent.com/u/00000/` where 00000 is your user ID.)
 
 ### Check If Everything Works
 
