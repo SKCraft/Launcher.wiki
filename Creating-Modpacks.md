@@ -20,7 +20,7 @@ Let's start creating modpacks!
 ### Explanation of Tabs
 
 * **Launch:** Add additional launch-time Java flags, one per line.
-* **User Files:** List files that the launcher will not replace if they already exist on the client.
+* **User Files:** List files that the launcher will not redownload or replace if they already exist on the client.
 * **Optional Features:** Configure sets of files that can be turned on or off by the user. This is further explained in [[Optional Features]].
 
 ## Adding Mods
@@ -29,7 +29,7 @@ Modpacks are structured like Minecraft's folder, so you have a config folder, a 
 
 1. Click "Open" to reveal the folder for your modpack.
 2. Put Forge and LiteLoader **installers** (NOT universal .jars) or Fabric Loader into the `loaders/` folder.
-3. Anything you want downloaded to the client, like configuration and mods, goes into the `src/` folder.
+3. Anything you want downloaded to the client, like configuration and mods, goes into the `src/` folder. Everything inside the `src/` folder will be placed in the instance's `.minecraft` folder.
 
 If you ever need examples, check the `sample-files` folder from the launcher download to see example (but fake) modpacks.
 
