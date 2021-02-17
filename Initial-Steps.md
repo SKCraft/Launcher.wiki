@@ -19,6 +19,9 @@ However, the exception is that you need to have a website you can put files on. 
 
 Don't worry if you don't have a website! Fortunately, there's OpenShift, which provides free website hosting. If you want to use OpenShift, we currently have [tutorial for users of Microsoft Windows](https://github.com/SKCraft/Launcher/wiki/OpenShift-Tutorial-%28Windows%29). If you use Mac OS X or Linux, then I'm afraid we haven't written one yet (but [[check out our forums|Getting Help]] and we'll see about helping you).
 
+The launcher & creator tools require Java 8 as a minimum.  
+If you find a Java version above 8 which still has Oracle support, and that the launcher does not support, this is a bug and should be reported as such.
+
 ## Compiling the Launcher
 
 1. Install the [Java 8 Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Set your `JAVA_HOME` environment variable to point to your JDK install. Google/search engine will assist. If you're too lazy [here](http://bfy.tw/NOip)
@@ -46,7 +49,7 @@ You will find several .jars that were just created in the following folders:
 
 As long as this is a clean build, there should only be 1 jar in each folder.
 
-Now, if you want to run the launcher, double click the .jar in launcher/build/libs. Try the fancy black one too. Also try the "creator-tools" one (NOTE: the creator tools require Java 8+, unlike the launcher which only requires Java 6+).
+Now, if you want to run the launcher, double click the .jar in launcher/build/libs. Try the fancy black one too. Also try the "creator-tools" one..
 
 **License Information:** The launcher is licensed under the open source LGPL license. If you make changes to the launcher's source code, you are legally obligated to release those changes if you release your launcher copy.
 
