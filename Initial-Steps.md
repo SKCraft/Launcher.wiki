@@ -99,9 +99,9 @@ Recompile the launcher again. If you already forgot how to:
 * Mac OS X users: Open Terminal, `cd /path/to/launcher`, and run `./build.sh`
 * Or via terminal: `./gradlew clean build`
 
-After it's done, go to the folder `launcher/build/libs/` and start the launcher by double clicking the `-all.jar` file.
+After it's done, go to the folder `launcher/build/libs/` and start the launcher by double clicking the `.jar` file.
 
-![Launcher Binary](http://i.imgur.com/zFaIEow.png)
+![Launcher Binary](https://i.witch.press/d8sYFVLS.png)
 
 If everything worked correctly, you should see "Light Modpack" and "Monster Modpack" in the launcher on the left. Double click one of the modpacks, enter your Minecraft account, and see if the game loads. 
 
