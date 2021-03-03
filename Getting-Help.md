@@ -1,5 +1,6 @@
 If you need help, you can:
 
-* [Post on the forum](http://forum.enginehub.org/forums/launcher.25/)
+* [Open a discussion](https://github.com/SKCraft/Launcher/discussions/new) here on GitHub
+* [Join the SKCraft Discord](https://discord.gg/BjsTzjqaJ9) and ask in the #launcher channel
 * [Join us on IRC: #sklauncher on EsperNet (irc.esper.net)](https://webchat.esper.net/?channels=sklauncher)
-* [Contact @sk89q on Twitter](http://www.twitter.com/sk89q)
+* [Contact @offbeatwitch on Twitter](http://www.twitter.com/offbeatwitch)
