@@ -37,6 +37,8 @@ Here's an example of loaders:
 
 ![Loaders](http://i.imgur.com/jmaINfZ.png)
 
+For further details on loaders, see [[Using Loaders]].
+
 ### Marking Files Client or Server-Only
 
 Whenever you want to make a mod or file client-only:
