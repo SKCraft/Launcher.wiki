@@ -33,7 +33,12 @@ Additional Reading:
 * [[OpenShift Tutorial (Windows)]]
 * [[Getting Help]]
 
-Find the launcher useful?
+**Find the launcher useful?**
+
+Donate to obw, the current maintainer:
 
 [![Support obw on Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/offbeatwitch/donate)
+
+Donate to sk89q, the original maintainer:
+
 [![Support sk89q on Patreon](https://i.imgur.com/Sg03Bzc.png)](https://www.patreon.com/sk89q)
