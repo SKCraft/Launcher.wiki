@@ -35,4 +35,5 @@ Additional Reading:
 
 Find the launcher useful?
 
-[![Support Me on Patreon](https://i.imgur.com/Sg03Bzc.png)](https://www.patreon.com/sk89q)
+[![Support obw on Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/offbeatwitch/donate)
+[![Support sk89q on Patreon](https://i.imgur.com/Sg03Bzc.png)](https://www.patreon.com/sk89q)
