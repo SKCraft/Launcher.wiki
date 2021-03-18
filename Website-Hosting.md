@@ -1,23 +1,23 @@
-~~If you don't have an older Dropbox account with the "Public" folder, you could try the following places for hosting a website.~~
-
-As of 2017-09-01 Dropbox has disabled the Public folder for **all** accounts. ([see here](https://www.dropbox.com/help/files-folders/public-folder))
+Below you can find details on various hosting providers that are available for hosting your launcher.
 
 ## Well Known, Trusted Companies
 
-| Name | Price | Type | Features | Notes |
-|---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
-| [DreamHost](https://www.dreamhost.com/) :star: | Paid | Shared Hosting, Cloud Hosting, Virtual Private Servers, Dedicated Servers |  | Very long running company |
-| [DigitalOcean](https://www.digitalocean.com/) :star: | Paid | Virtual Private Servers |  | Reliable |
-| [RamNode](https://www.ramnode.com/) :star: | Paid | Virtual Private Servers |  | Reliable |
-| [Linode](https://www.linode.com/) :star: | Paid | Virtual Private Servers |  | Reliable |
-| [Amazon AWS](https://aws.amazon.com/s3/pricing/) | Free for 1 year | Cloud Hosting |  |  |
+| Name | Price | Type | Notes |
+|------|-------|------|-------|
+| [20i](https://www.20i.com/web-hosting) :star: | Paid | CDN, Shared Hosting, Virtual Private Servers | Trusted stable web host, CDN service included, reasonable pricing |
+| [Fasthosts](https://www.fasthosts.co.uk/) | Paid | Shared Hosting, Virtual Private Servers | Long running UK-based web hosting company, good pricing |
+| [DreamHost](https://www.dreamhost.com/) :star: | Paid | Shared Hosting, Cloud Hosting, Virtual Private Servers, Dedicated Servers | Very long running company |
+| [DigitalOcean](https://www.digitalocean.com/) :star: | Paid | Virtual Private Servers | Reliable |
+| [RamNode](https://www.ramnode.com/) :star: | Paid | Virtual Private Servers | Reliable |
+| [Linode](https://www.linode.com/) :star: | Paid | Virtual Private Servers | Reliable |
+| [Amazon AWS](https://aws.amazon.com/s3/pricing/) | Free for 1 year | Cloud Hosting | |
 
 Note: Students can get the [GitHub Student Pack](https://education.github.com/pack), which gives $50 in DigitalOcean credit (good for 1 year of lowest tier hosting).
 
 ## Reliable, But Not Recommended
 
 | Name | Price | Type | Features | Notes |
-|---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
+|------|-------|------|----------|-------|
 | [GitHub](https://www.github.com) pages | Free | Static Hosting | Unlimited space | Your website might be taken down by modders using the DMCA |
 | [BitBucket](https://confluence.atlassian.com/bitbucket/publishing-a-website-on-bitbucket-cloud-221449776.html) | Free | Static Hosting | Unlimited space | We don't know how well this works |
 | [Netlify](https://www.netlify.com/) | Free | Static Hosting CDN | 100 GB bandwidth | Operates primarily as a build service and CDN. Reliable, but free tier may be further limited in future. |
@@ -25,7 +25,7 @@ Note: Students can get the [GitHub Student Pack](https://education.github.com/pa
 ## Potentially Unreliable
 
 | Name | Price | Type | Features | Notes |
-|---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
+|------|-------|------|----------|-------|
 | [InfinityFree](https://infinityfree.net/) | Free | Static Hosting |  | We have no experience with this; company might disappear randomly without notice |
 | [Forge](https://getforge.com/features) | Free | Static Hosting | 1 GB bandwidth | We have no experience with this; company might disappear randomly without notice |
 | [Freehostia](http://www.freehostia.com/) | Free | Shared Hosting |  | Potentially unreliable |
