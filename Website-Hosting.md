@@ -1,6 +1,6 @@
 ~~If you don't have an older Dropbox account with the "Public" folder, you could try the following places for hosting a website.~~
 
-As of 2017-09-01 Dropbox has disabled the Public folder for **all** accounts. ( [Source](https://www.dropbox.com/help/files-folders/public-folder) )
+As of 2017-09-01 Dropbox has disabled the Public folder for **all** accounts. ([see here](https://www.dropbox.com/help/files-folders/public-folder))
 
 ## Well Known, Trusted Companies
 
@@ -20,16 +20,15 @@ Note: Students can get the [GitHub Student Pack](https://education.github.com/pa
 |---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
 | [GitHub](https://www.github.com) pages | Free | Static Hosting | Unlimited space | Your website might be taken down by modders using the DMCA |
 | [BitBucket](https://confluence.atlassian.com/bitbucket/publishing-a-website-on-bitbucket-cloud-221449776.html) | Free | Static Hosting | Unlimited space | We don't know how well this works |
+| [Netlify](https://www.netlify.com/) | Free | Static Hosting CDN | 100 GB bandwidth | Operates primarily as a build service and CDN. Reliable, but free tier may be further limited in future. |
 
 ## Potentially Unreliable
 
 | Name | Price | Type | Features | Notes |
 |---------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------|-----------------|----------------------------------------------------------------------------------|
-| [BitBalloon](https://www.bitballoon.com/) | Free | Static Hosting |  | We have no experience with this; company might disappear randomly without notice |
+| [InfinityFree](https://infinityfree.net/) | Free | Static Hosting |  | We have no experience with this; company might disappear randomly without notice |
 | [Forge](https://getforge.com/features) | Free | Static Hosting | 1 GB bandwidth | We have no experience with this; company might disappear randomly without notice |
-| [Netlify](https://www.netlify.com/) | Free | Static Hosting | 1 GB bandwidth | We have no experience with this; company might disappear randomly without notice |
 | [Freehostia](http://www.freehostia.com/) | Free | Shared Hosting |  | Potentially unreliable |
-| [5 GB Free](https://5gbfree.com/) | Free | Shared Hosting |  | Potentially unreliable |
 | [000webhost](http://www.000webhost.com/) | Free | Shared Hosting |  | Potentially unreliable; hacked and customer database stolen in October 2015 |
 
 ## Alternatives
