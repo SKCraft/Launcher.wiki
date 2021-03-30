@@ -75,12 +75,12 @@ latestUrl=http://example.com/latest.json
 ## Recompiling
 
 1. Recompile the entire launcher again (using `gradlew clean build`).
-2. Double click the `-all.jar` file in `launcher-bootstrap/build/libs` to make sure it works.
+2. Double click the `.jar` file in `launcher-bootstrap/build/libs` to make sure it works.
 3. Check your home folder (BSD/Linux/Mac OS X users) or `My Documents` (Windows users) to see the folder name that you used.
 
 ![My Documents](http://i.imgur.com/aYLSbo2.png)
 
-If everything works, you are done! Give players a copy of the bootstrapper `-all.jar` file.
+If everything works, you are done! Give players a copy of the bootstrapper `.jar` file.
 
 ## Distributing Executables
 
