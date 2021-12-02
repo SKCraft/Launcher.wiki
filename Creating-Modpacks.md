@@ -136,7 +136,7 @@ A package listing file lists all the modpacks that the user can download.
 
 ## Upload Everything
 
-Upload the contents of the `_upload` folder to your website (or Dropbox), replacing the sample files that you previously uploaded.
+Upload the contents of the `_upload` folder to your website, replacing the sample files that you previously uploaded.
 
 If you are using FTP to upload, remember to switch your client to "binary mode."
 
