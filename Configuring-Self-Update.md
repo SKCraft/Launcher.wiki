@@ -120,9 +120,7 @@ Windows users without access to Mac OS X can create .zip.app bundles using Maven
 
 It is possible to build a Linux package for every Linux distribution that you are interested in, but this is outside the scope of the article. It is easiest to just provide the .jar for Linux users.
 
-[Here's an example of a SKCraft Launcher package for Arch Linux.](https://aur.archlinux.org/packages/skcraft-launcher/) It is specifically for sk89q's server.
-
-It's also possible to provide an .sh file that the user can run.
+There are other good options, such as [AppImage](https://appimage.org/).
 
 ### Creating Installers
 
