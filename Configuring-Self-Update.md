@@ -1,4 +1,4 @@
-The bootstrap is a separate program used to self-update the launcher. Following thee instructions will generate the bootstrap program.
+The bootstrap is a separate program used to self-update the launcher. Following these instructions will generate the bootstrap program.
 
 ## What The Boostrapper Does
 
