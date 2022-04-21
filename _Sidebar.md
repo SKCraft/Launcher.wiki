@@ -3,6 +3,7 @@
 Tutorial
 
 1. [[Initial Steps]]
+    * [[Customizing the Launcher|Initial Steps#customizing the launcher]]
 2. [[Creating Modpacks]]
     * [[Using Loaders]]
     * [[Optional Features]]
