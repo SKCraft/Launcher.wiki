@@ -5,7 +5,7 @@ You can build modpacks via command line tools as well.
 Get the .jar from the `launcher-builder/build/libs/` folder.
 
 ```
-java -jar launcher-builder-X.Y.Z-SNAPSHOT-all.jar
+java -jar launcher-builder-X.Y.Z-SNAPSHOT.jar
     --version "pick_a_version"
     --input .
     --output upload
