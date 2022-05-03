@@ -24,6 +24,7 @@ Customization:
 
 * [[Localization]]
 * [[News Page Guide]]
+* [[Custom Microsoft OAuth application]]
 * [[Using an IDE]] (Eclipse, IntelliJ)
 
 Additional Reading:
