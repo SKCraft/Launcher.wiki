@@ -8,8 +8,13 @@ Times, dates, and other numbers should automatically be localized based on the u
 
 ## Encoding
 
-Be aware that, at the moment, the launcher loads language files using the ISO-8859-1 encoding, which [covers only a subset of world languages](https://en.wikipedia.org/wiki/ISO/IEC_8859-1).
+By default, the launcher loads language files using the ISO-8859-1 encoding, which [covers only a subset of world languages](https://en.wikipedia.org/wiki/ISO/IEC_8859-1).
 
-If your language is covered, **remember to save the file as ISO-8859-1** and not UTF-8.
+To support other languages, the launcher can now optionally load your resource file as UTF-8. If you wish to do this, you must save the file as "UTF-8 with BOM".
+The BOM (byte-order mark) is a sequence of bytes at the beginning of the file that the launcher uses to detect that the file is UTF-8 and not ISO-8859-1.
 
-If yours is not, please [request a feature to set the encoding](https://github.com/SKCraft/Launcher/issues).
+Notepad++ can convert files to this encoding:
+
+![Screenshot of notepad++ Encoding menu](https://i.witch.press/Xhak9oFc.png)
+
+If your chosen text editor has a similar option that should also work.
