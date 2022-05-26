@@ -6,7 +6,7 @@ You may wish to create a custom OAuth application to remove the reference to "SK
 
 ## Creating a custom OAuth application
 
-1. Read [Microsoft's quick-start guide](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
+1. Read [Microsoft's quick-start guide](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app). Note that you want to make an app for "Mobile and desktop applications" - you set this in the dropdown next to the redirect URI.
 2. Navigate to the Authentication tab on the left of the app's management page, and add a new redirect URI to `http://localhost`:
 
 ![Screenshot showing the process for adding a new redirect URI](https://cdn.discordapp.com/attachments/943616027911135292/943638109642457148/shot-160222-223530.png)
