@@ -17,7 +17,7 @@ Most of the tutorial just involves clicking buttons, entering values, or putting
 
 However, the exception is that you need to have a website you can put files on. If you already have one, you can skip this section.
 
-Don't worry if you don't have a website! Fortunately, there's OpenShift, which provides free website hosting. If you want to use OpenShift, we currently have [tutorial for users of Microsoft Windows](https://github.com/SKCraft/Launcher/wiki/OpenShift-Tutorial-%28Windows%29). If you use Mac OS X or Linux, then I'm afraid we haven't written one yet (but [[check out our forums|Getting Help]] and we'll see about helping you).
+Don't worry if you don't have a website! We maintain a [list of recommended web hosts](/SKCraft/Launcher/wiki/Website-Hosting) for you to choose from - it's very easy to upload files to static hosting!
 
 The launcher & creator tools require Java 8 as a minimum.  
 If you find a Java version above 8 which still has Oracle support, and that the launcher does not support, this is a bug and should be reported as such.
