@@ -1,3 +1,5 @@
+**NOTE: this tutorial hasn't been updated in years and is outdated. It is left here for historical reasons, and to keep around the Putty and FileZilla guides, which are generally useful.**
+
 This tutorial let you setup a free website at OpenShift using Windows. The tutorial consists of three major parts:
 
 1. Generating of your private and public keys, which is like your password for OpenShift.
