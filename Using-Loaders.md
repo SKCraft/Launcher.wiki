@@ -34,3 +34,9 @@ Below you can see the latest available version; find that version's folder in th
 ![Maven metadata URL](https://img.shields.io/maven-metadata/v?color=forestgreen&label=fabric-loader&metadataUrl=https%3A%2F%2Fmaven.fabricmc.net%2Fnet%2Ffabricmc%2Ffabric-loader%2Fmaven-metadata.xml)
 
 **IMPORTANT: The Fabric Installer, which is more readily available, is version independent and cannot be used as a loader.**
+
+### Quilt
+
+Works basically the same as Fabric above. The [Quilt Maven](https://maven.quiltmc.org/repository/release/org/quiltmc/quilt-loader/) has loader JARs.
+
+![Maven metadata URL](https://img.shields.io/maven-metadata/v?color=forestgreen&label=quilt-loader&metadataUrl=https%3A%2F%2Fmaven.quiltmc.org%2Frepository%2Frelease%2Forg%2Fquiltmc%2Fquilt-loader%2Fmaven-metadata.xml)
