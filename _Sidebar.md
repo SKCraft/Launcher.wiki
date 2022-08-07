@@ -32,7 +32,6 @@ Additional Reading:
 * [[FAQ]]
 * [[Common Problems]]
 * [[Website Hosting]]
-* [[OpenShift Tutorial (Windows)]]
 * [[Getting Help]]
 
 **Find the launcher useful?**
