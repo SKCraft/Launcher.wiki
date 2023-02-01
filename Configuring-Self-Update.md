@@ -150,7 +150,7 @@ Whenever you want to push an update:
 
 1. Update the version in `build.gradle` (NOTE: Unlike the versions for modpacks, this version should actually be a proper version like #.#.# or #.#, or #).
 2. Recompile the launcher.
-3. Upload the pack-compressed version of your .jar.
+3. Upload the new launcher .jar.
 4. Update the version number and URL in `latest.json`.
 
 You never should need to update the bootstrapper.
